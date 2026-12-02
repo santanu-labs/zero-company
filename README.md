@@ -1,3 +1,7 @@
+> **Zero Company fork.** This repository adds live AI-employee standups (LiveKit),
+> Slack updates, industry company templates and a revenue scorecard on top of
+> Paperclip. Start with [doc/zero-company/README.md](doc/zero-company/README.md).
+
 <p align="center">
   <img src="doc/assets/banner.jpg" alt="Paperclip is the app people use to manage AI agents for work." width="720" />
 </p>
