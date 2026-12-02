@@ -84,12 +84,17 @@ Two levels:
    channel and paste the URL into the plugin's *Slack incoming webhook URL*
    setting. You get the join link and agenda at every standup, the minutes
    and decisions afterwards, and a post for every new revenue entry.
-2. **Two-way conversations (optional).** Install a community Slack plugin from
-   the Plugins page by npm name, for example `paperclip-plugin-slack`
-   (approvals, multi-agent threads, slash commands) or
-   `@cartage/paperclip-plugin-slack-agent` (each agent answers @mentions and DMs
-   and a mention opens a Paperclip issue). Review community plugins before
-   installing them: they run with the capabilities you grant.
+2. **Two-way conversations.** Paperclip has a built-in Slack chat connector
+   (experimental): **Instance Settings → Experimental → Chat connectors**, then
+   **Connectors → Slack → Chat with an agent** and pick the Chief of Staff.
+   Paperclip creates and installs the Slack app from an app configuration
+   token. It needs a public HTTPS URL (Railway gives you one). See
+   `doc/chat-connector-development.md`.
+
+## 7. Deploy
+
+See [RAILWAY.md](RAILWAY.md) for a cloud deployment on Railway with cloud
+models.
 
 ## Guardrails
 
