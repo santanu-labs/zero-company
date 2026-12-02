@@ -17,7 +17,7 @@ const COMPANY_SLUGS = [
 ];
 
 const REQUIRED_ROUTINES = ["morning-standup", "evening-standup", "weekly-revenue-review"];
-const REQUIRED_LOCAL_SKILLS = ["standup-brief", "hire-proposal", "revenue-review"];
+const REQUIRED_LOCAL_SKILLS = ["standup-brief", "hire-proposal", "revenue-review", "team-room"];
 
 const companyTeams = catalogTeams.filter((team) => team.category === "companies");
 

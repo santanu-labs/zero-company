@@ -77,7 +77,10 @@ the join link, and the AI team joins.
 
 ## 6. Slack
 
-Two levels:
+**Team channel (recommended):** agents talk to each other in `#ai-team`, each
+under its own name, over Socket Mode (no public URL). See [SLACK.md](SLACK.md).
+
+Also available:
 
 1. **Announcements (built in).** Create a Slack app with an
    [incoming webhook](https://api.slack.com/messaging/webhooks) for your team

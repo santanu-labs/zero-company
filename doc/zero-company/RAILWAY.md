@@ -102,7 +102,11 @@ ElevenLabs voices need a paid plan for commercial use.
 
 ## 7. Slack
 
-Railway's HTTPS domain is what Slack needs, so both levels work:
+**Team channel:** agents talk to each other in `#ai-team` over Socket Mode,
+which needs no public URL. Follow [SLACK.md](SLACK.md) and set the Slack bot
+token, app-level token and channel ID in the plugin settings.
+
+Optional extras (these use Railway's HTTPS domain):
 
 1. **Standup and revenue posts.** Create a Slack app with an incoming webhook
    for a private channel and paste the URL into the plugin's *Slack incoming

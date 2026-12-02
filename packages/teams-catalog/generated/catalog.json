@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packageName": "@paperclipai/teams-catalog",
   "packageVersion": "0.1.0",
-  "generatedAt": "2026-12-02T11:11:49.911Z",
+  "generatedAt": "2026-12-02T12:12:57.195Z",
   "teams": [
     {
       "id": "paperclipai:bundled:company-defaults:core-exec-team",
@@ -476,7 +476,7 @@
         "projects": 3,
         "tasks": 0,
         "routines": 4,
-        "localSkills": 6,
+        "localSkills": 7,
         "catalogSkills": 2,
         "externalSkillSources": 0
       },
@@ -577,6 +577,20 @@
           ],
           "resolved": true,
           "localPath": "skills/standup-brief/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "team-room",
+          "agentSlugs": [
+            "account-manager",
+            "chief-of-staff",
+            "copywriter",
+            "creative-director",
+            "media-buyer",
+            "performance-analyst"
+          ],
+          "resolved": true,
+          "localPath": "skills/team-room/SKILL.md"
         }
       ],
       "envInputs": [],
@@ -585,8 +599,8 @@
         {
           "path": "TEAM.md",
           "kind": "team",
-          "sizeBytes": 2138,
-          "sha256": "c188df9f24098b86fc17e2e346da09589e8a91ca3e1e785263d46f3f0ffefd75"
+          "sizeBytes": 2305,
+          "sha256": "0415e24855fe52dc1de8bb349d1c7327cfdf5475042294850378f6939a9e158d"
         },
         {
           "path": ".paperclip.yaml",
@@ -597,38 +611,38 @@
         {
           "path": "agents/account-manager/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 274,
-          "sha256": "1a3da03ad4f3f7bee76101500e1e9483101c44f84a0206426ab6d4c8c1916b3a"
+          "sizeBytes": 344,
+          "sha256": "e5e10ca67d934e19d2359287205fba9e82de9c05be9cabaa2d18cdfa0ac0e9b8"
         },
         {
           "path": "agents/chief-of-staff/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 1003,
-          "sha256": "4c700b2313964247e11f0f779a1d48f389f372c2c4dc49d922ea5f150e8c77de"
+          "sizeBytes": 1153,
+          "sha256": "182eee853e5ad7b5d42e124c4a8aef60939ecd257b9d9873047822b9bf603f48"
         },
         {
           "path": "agents/copywriter/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 254,
-          "sha256": "0571e96b4ee848e36c846bcb76c5937c97c1f868b6c0d5735a7efc84deb0dfdc"
+          "sizeBytes": 324,
+          "sha256": "a208c97adf988fe5eeb06ba567078516fd6c6f38c848dc3235c27e64eaa9e995"
         },
         {
           "path": "agents/creative-director/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 305,
-          "sha256": "0122c84cd524abcac9cc53aa2f79f016219bb896ca06e15901a078f7bbf7b426"
+          "sizeBytes": 375,
+          "sha256": "0ba40e42c20f09e5ecd14ad5f757e1c3114a4615e8b824387974a11c4faa130e"
         },
         {
           "path": "agents/media-buyer/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 256,
-          "sha256": "d1ae5a7f0901730a5268bdb3c132da723540b285f3a7d1b97029407e73c53ab9"
+          "sizeBytes": 326,
+          "sha256": "bb789fef2d5c7eeac5462500b7bd6b9dd6a8e12505627668d2ab1fd096c2be23"
         },
         {
           "path": "agents/performance-analyst/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 265,
-          "sha256": "e15da86a425fa49bb9f4f5e8c774a399e1ed6dc99eb589fbfd97ce3da2ebb1ae"
+          "sizeBytes": 335,
+          "sha256": "6e181a4432674545aa079a865757407e5296845ee649856522c6e77daa0abbb5"
         },
         {
           "path": "projects/campaigns/PROJECT.md",
@@ -707,11 +721,17 @@
           "kind": "skill",
           "sizeBytes": 1305,
           "sha256": "20e02a52b292925f354864c27822308253d10a467b6f00b798333106f349338a"
+        },
+        {
+          "path": "skills/team-room/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1324,
+          "sha256": "110c7a5342510efd51c5d50a2475914eb4a914f0e5d821dee7763601a17db780"
         }
       ],
       "trustLevel": "assets",
       "compatibility": "compatible",
-      "contentHash": "sha256:5d6337290b094cd23dc23db764f29aa9953fa1535b09328e1449637d7cf1e1b5"
+      "contentHash": "sha256:f18efc8b9fd235f12224a93b62b81c4c6b8f9c85eed7e736fcf880387a453b86"
     },
     {
       "id": "paperclipai:optional:companies:law-firm",
@@ -741,7 +761,7 @@
         "projects": 3,
         "tasks": 0,
         "routines": 4,
-        "localSkills": 7,
+        "localSkills": 8,
         "catalogSkills": 2,
         "externalSkillSources": 0
       },
@@ -850,6 +870,20 @@
           ],
           "resolved": true,
           "localPath": "skills/standup-brief/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "team-room",
+          "agentSlugs": [
+            "business-developer",
+            "chief-of-staff",
+            "contracts-specialist",
+            "intake-coordinator",
+            "legal-research-lead",
+            "legal-researcher"
+          ],
+          "resolved": true,
+          "localPath": "skills/team-room/SKILL.md"
         }
       ],
       "envInputs": [],
@@ -858,8 +892,8 @@
         {
           "path": "TEAM.md",
           "kind": "team",
-          "sizeBytes": 2273,
-          "sha256": "85fa51a53ddbc8ba721574b53da3f8c1a2a408737ab9417cf641ec90bcbae4ac"
+          "sizeBytes": 2440,
+          "sha256": "0bbbe0946a672d091b0013705bea7c3dc10afc73ef113ed7bcf93529f130d572"
         },
         {
           "path": ".paperclip.yaml",
@@ -870,38 +904,38 @@
         {
           "path": "agents/business-developer/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 354,
-          "sha256": "60a8400dca9e298f920ea6d76416d699e703fc23f7708842903df9acbd6ae087"
+          "sizeBytes": 424,
+          "sha256": "8bdd7c6066b69692443556a0ae7464d46974d6962f454ba6ca11702b513b5f72"
         },
         {
           "path": "agents/chief-of-staff/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 1011,
-          "sha256": "0d0bff841f34ac4b017d36a200b23f0fc83991219f4858b44d9264271c20f748"
+          "sizeBytes": 1161,
+          "sha256": "fe92edfeaf1f7ce9c317700f57617426143cc304c5860799f3b0f4caa8de9172"
         },
         {
           "path": "agents/contracts-specialist/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 288,
-          "sha256": "7ab3c3657388840a6cd73a5737db9c4188cbd46e6190589eb98325301e04a13f"
+          "sizeBytes": 358,
+          "sha256": "390c6a6dcf130f0a5caebb65b55a759c186c2d8fa760765d08c42f47e4f3f4ad"
         },
         {
           "path": "agents/intake-coordinator/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 306,
-          "sha256": "eb72822b172edacc4b543fd1c28af4ae0d07b3ebaa67aafc125d810262a119fc"
+          "sizeBytes": 376,
+          "sha256": "5c39272b5d5b28aab2f69040af3af35d12bca3fadf638926f1911767d9847c56"
         },
         {
           "path": "agents/legal-research-lead/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 355,
-          "sha256": "7d94ea0b26fe87c8f306f6efeb7016a1a762803e8be28dd5008ff85b8be8334b"
+          "sizeBytes": 425,
+          "sha256": "67ee2a86a31c56a6dd5ee41cecba1fb3de3f2aea6805288a1a63b596c26d027b"
         },
         {
           "path": "agents/legal-researcher/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 287,
-          "sha256": "ef0c550e1f6f571386cee078337e3aaa8f59778e7d9b0e841bdf90e8bf52d500"
+          "sizeBytes": 357,
+          "sha256": "e04396b0438d44fc83feb2e85d74b60774e7476e5fb562128cd14f98e4e5a918"
         },
         {
           "path": "projects/company-ops/PROJECT.md",
@@ -986,11 +1020,17 @@
           "kind": "skill",
           "sizeBytes": 1305,
           "sha256": "20e02a52b292925f354864c27822308253d10a467b6f00b798333106f349338a"
+        },
+        {
+          "path": "skills/team-room/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1324,
+          "sha256": "110c7a5342510efd51c5d50a2475914eb4a914f0e5d821dee7763601a17db780"
         }
       ],
       "trustLevel": "assets",
       "compatibility": "compatible",
-      "contentHash": "sha256:cb0393318e707ca4556b97800da20e82cc75b3ddb473722758a2094aa20e904a"
+      "contentHash": "sha256:d174ca129b0cf894ee684eb4a849e23e5f5b75358e6c10e1ad0a0341727041f0"
     },
     {
       "id": "paperclipai:optional:companies:media-house",
@@ -1022,7 +1062,7 @@
         "projects": 3,
         "tasks": 0,
         "routines": 5,
-        "localSkills": 7,
+        "localSkills": 8,
         "catalogSkills": 2,
         "externalSkillSources": 0
       },
@@ -1133,6 +1173,20 @@
           ],
           "resolved": true,
           "localPath": "skills/story-brief/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "team-room",
+          "agentSlugs": [
+            "chief-of-staff",
+            "editor-in-chief",
+            "partnerships-lead",
+            "researcher-writer",
+            "social-media-manager",
+            "video-producer"
+          ],
+          "resolved": true,
+          "localPath": "skills/team-room/SKILL.md"
         }
       ],
       "envInputs": [],
@@ -1141,8 +1195,8 @@
         {
           "path": "TEAM.md",
           "kind": "team",
-          "sizeBytes": 2223,
-          "sha256": "f9d4cfff6fcbcdf3e40bbee7c2e20b1575782baafeff029cacf5555526adab37"
+          "sizeBytes": 2390,
+          "sha256": "d3f59b03733f95b33c2667e10735732ea9a98bc39a2611c5f78d324afac8a15f"
         },
         {
           "path": ".paperclip.yaml",
@@ -1153,38 +1207,38 @@
         {
           "path": "agents/chief-of-staff/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 996,
-          "sha256": "9812db87495be431715be7c22aed8a6c1f32b5c409e74cc87aa9506c39622741"
+          "sizeBytes": 1146,
+          "sha256": "57ba31d27a3c3b429e0f5425fb4f3b9d0d2453717426f6158bc0754030bbcb80"
         },
         {
           "path": "agents/editor-in-chief/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 315,
-          "sha256": "05e024555786e8fd3e1737037d217d07694fb1176a5f514dab78f9405d099991"
+          "sizeBytes": 385,
+          "sha256": "2c587ef039687a424ed04ba7e0a194dd10f78b8774c6a49e141c559ddf994d48"
         },
         {
           "path": "agents/partnerships-lead/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 306,
-          "sha256": "732454b0178e61ffadea6b745e06457b256d2a0f2f5d16a21dab0cad47fb160d"
+          "sizeBytes": 376,
+          "sha256": "691fff2c1d57930370e14d0ce9d9cb89571dc093f97364fd32098de20c7abff0"
         },
         {
           "path": "agents/researcher-writer/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 270,
-          "sha256": "7091a5ed5ab049516b907c3ba2e4213a1305f8864dc542c958f93ba447123db7"
+          "sizeBytes": 340,
+          "sha256": "b523620f4c92e9c54111056e68c01afaa6c469a337b0e10646ba83fc71e91dd7"
         },
         {
           "path": "agents/social-media-manager/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 280,
-          "sha256": "36208e4295d94b0f7173b3051196d892ddefc0bfe839360ff516e91bc03e3bcd"
+          "sizeBytes": 350,
+          "sha256": "66a9c6617054390b6bdef073d1652ff20c56ae8d40079497f41809c0046d0c48"
         },
         {
           "path": "agents/video-producer/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 243,
-          "sha256": "d4ba88e89e1ccf317dc5a32cb479e2b220896305bf4c668a623672973a2a8bc8"
+          "sizeBytes": 313,
+          "sha256": "305f19db93cf9756130ad377c1af3ca510c9306283bbb1753d6dfad959f39c90"
         },
         {
           "path": "projects/audience-and-revenue/PROJECT.md",
@@ -1275,11 +1329,17 @@
           "kind": "skill",
           "sizeBytes": 467,
           "sha256": "9bcb9875d0d459c69383b1528592ba7e67b633c64a1a709a9877f5ade5ac0180"
+        },
+        {
+          "path": "skills/team-room/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1324,
+          "sha256": "110c7a5342510efd51c5d50a2475914eb4a914f0e5d821dee7763601a17db780"
         }
       ],
       "trustLevel": "assets",
       "compatibility": "compatible",
-      "contentHash": "sha256:d5b8e3f877729c50ef8ff2148bd1f38d92a1490762274ff5b6ee1c011ead367f"
+      "contentHash": "sha256:38072bded6083d6a7dfa9ed5cd22a69d9823428a74ccd7c9bfdebc76223f5b3b"
     },
     {
       "id": "paperclipai:optional:companies:sales-marketing-agency",
@@ -1311,7 +1371,7 @@
         "projects": 3,
         "tasks": 0,
         "routines": 5,
-        "localSkills": 7,
+        "localSkills": 8,
         "catalogSkills": 2,
         "externalSkillSources": 0
       },
@@ -1421,6 +1481,20 @@
           ],
           "resolved": true,
           "localPath": "skills/standup-brief/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "team-room",
+          "agentSlugs": [
+            "account-manager",
+            "business-developer",
+            "chief-of-staff",
+            "content-strategist",
+            "head-of-marketing",
+            "seo-specialist"
+          ],
+          "resolved": true,
+          "localPath": "skills/team-room/SKILL.md"
         }
       ],
       "envInputs": [],
@@ -1429,8 +1503,8 @@
         {
           "path": "TEAM.md",
           "kind": "team",
-          "sizeBytes": 2235,
-          "sha256": "dbb149cede7e21912d8cf15447b4204b0481107c12ef31157a039c9f9a3ee067"
+          "sizeBytes": 2402,
+          "sha256": "ec4771a92a319894be7073e1bd6b8ff3191e0d5cf62489083f09f70e977a0ec4"
         },
         {
           "path": ".paperclip.yaml",
@@ -1441,38 +1515,38 @@
         {
           "path": "agents/account-manager/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 280,
-          "sha256": "d14231ba25d19c3876b2348f225b7f1cf176b8a740292af046f25a3831d776a0"
+          "sizeBytes": 350,
+          "sha256": "2f6dab66dbf51c4b6778afcd439ea068e8425c0a5cc18400d59a71fa018880c1"
         },
         {
           "path": "agents/business-developer/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 265,
-          "sha256": "7828e9911964c30beaf62491dfe914a19cc70d9dbe6a7f418e131bf4a10b9893"
+          "sizeBytes": 335,
+          "sha256": "1137c265cd13a24f4b2d249b9c36637b9b06a59735c2f16937a6993e907cbf58"
         },
         {
           "path": "agents/chief-of-staff/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 1011,
-          "sha256": "87a38f1d2babcd005910b7bbd623fc6a888ce2bdd516f2c6327c295e2e04845a"
+          "sizeBytes": 1161,
+          "sha256": "8efa72f5c977d716b29f08aea8a5d99b2d83dcd49f042f39f9b459c37cafe017"
         },
         {
           "path": "agents/content-strategist/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 295,
-          "sha256": "21f5d18adfd35c14efa4a2dc2554381a9b3abedfec722d565bf4982eef8062c2"
+          "sizeBytes": 365,
+          "sha256": "61d03828e1c87e40215a78e9f1b07428c166ffb277e0344c0fda838b17647075"
         },
         {
           "path": "agents/head-of-marketing/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 321,
-          "sha256": "a8989614f7bba2e9261becd3d91f49b8ab0ba79b71b8682741b383bbffdf4848"
+          "sizeBytes": 391,
+          "sha256": "5ff354e973837422fd540febb43ed97ce60fd321335594d602642d60c75321dc"
         },
         {
           "path": "agents/seo-specialist/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 274,
-          "sha256": "da6a4654286b179fc1d6aa3ad1dbe721809e16f64b96e3b43f02e77db450510d"
+          "sizeBytes": 344,
+          "sha256": "0175a9ebec535d43d334c11b7f0256a49df40fd7a95ce73c9aeeb8a018e27417"
         },
         {
           "path": "projects/client-delivery/PROJECT.md",
@@ -1563,11 +1637,17 @@
           "kind": "skill",
           "sizeBytes": 1305,
           "sha256": "20e02a52b292925f354864c27822308253d10a467b6f00b798333106f349338a"
+        },
+        {
+          "path": "skills/team-room/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1324,
+          "sha256": "110c7a5342510efd51c5d50a2475914eb4a914f0e5d821dee7763601a17db780"
         }
       ],
       "trustLevel": "assets",
       "compatibility": "compatible",
-      "contentHash": "sha256:cf14c1427f88063f725027d89c4dda517abb5c5da0dffe4e0734625654df3df1"
+      "contentHash": "sha256:e7af3b9fe2cd958103755c23efc6a4b462c9984a9782bc42d877aad821f29c13"
     },
     {
       "id": "paperclipai:optional:companies:software-company",
@@ -1598,7 +1678,7 @@
         "projects": 3,
         "tasks": 0,
         "routines": 5,
-        "localSkills": 6,
+        "localSkills": 7,
         "catalogSkills": 4,
         "externalSkillSources": 0
       },
@@ -1721,6 +1801,21 @@
           ],
           "resolved": true,
           "localPath": "skills/standup-brief/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "team-room",
+          "agentSlugs": [
+            "chief-of-staff",
+            "cto",
+            "growth-marketer",
+            "product-manager",
+            "qa",
+            "sales-lead",
+            "senior-engineer"
+          ],
+          "resolved": true,
+          "localPath": "skills/team-room/SKILL.md"
         }
       ],
       "envInputs": [],
@@ -1729,8 +1824,8 @@
         {
           "path": "TEAM.md",
           "kind": "team",
-          "sizeBytes": 2269,
-          "sha256": "8021b388a5f637809b6c3dc4adae75da34a2974804f10d07437ad2d1be985d1e"
+          "sizeBytes": 2436,
+          "sha256": "f402670be042ea0fd74d5ef5f2cf5042a14765a2711a7988e1f501cc7b8c9b9e"
         },
         {
           "path": ".paperclip.yaml",
@@ -1741,44 +1836,44 @@
         {
           "path": "agents/chief-of-staff/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 1001,
-          "sha256": "8fa4dd3b763252ab4297f099cf75ea05c9ee519a2f2377842efb665d3d6e91ef"
+          "sizeBytes": 1151,
+          "sha256": "ff0882afdf95d6b4985edcef0d424d09e5ef124e27cb2cfd7e06e0e2f0a379eb"
         },
         {
           "path": "agents/cto/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 353,
-          "sha256": "071828f6ca6e95fd64524e567354f64e0b6a9a0af29489f1fb80ae8ead58bfce"
+          "sizeBytes": 423,
+          "sha256": "01135104dbd406837cca885eae5a363732c09d47bc15cd7dfd39b5774feb38b8"
         },
         {
           "path": "agents/growth-marketer/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 302,
-          "sha256": "9a40fa0dc9ddf3a0ec5649e85597eb0af05ed0572dc6c8c093a85d0139bbb5a0"
+          "sizeBytes": 372,
+          "sha256": "468e00bcd18a4293b3487b1df08e9da6a252d54a4aecbb072725dd23627b57dc"
         },
         {
           "path": "agents/product-manager/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 308,
-          "sha256": "f201a9f51befc3b44ce21defbb9c6a90a509a6d71ab923cf4035ef94889440c4"
+          "sizeBytes": 378,
+          "sha256": "3a5df0cae4855abf7855c74585c3187faf292e646044c431c0fca084a100207e"
         },
         {
           "path": "agents/qa/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 201,
-          "sha256": "5b46c7fa169be4b69c4e920c8845e850b5e57800f1b915a6d0470463cc00d354"
+          "sizeBytes": 271,
+          "sha256": "1fd5dfe98fa9da36d13f42f4082c1b0df42bb64da3dfc78c6a7e7d275b49ea66"
         },
         {
           "path": "agents/sales-lead/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 258,
-          "sha256": "e35fe42477368e90941320a8a690568f977c5d14e1cadd0ff1774ea1f118794f"
+          "sizeBytes": 328,
+          "sha256": "97b1a39a8e14da7cb34abbc7a5b4261d6249ac887ff75f8b6f72d8c02257bdfc"
         },
         {
           "path": "agents/senior-engineer/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 280,
-          "sha256": "21600d58ba77f9ba73e59d1036a1cc2fef3a5e81042e1639932002cefc497892"
+          "sizeBytes": 350,
+          "sha256": "794b9e102e69439b0b43f2514f0cfafd43e846ae71db9c4c996eea8343e187af"
         },
         {
           "path": "projects/company-ops/PROJECT.md",
@@ -1863,11 +1958,17 @@
           "kind": "skill",
           "sizeBytes": 1305,
           "sha256": "20e02a52b292925f354864c27822308253d10a467b6f00b798333106f349338a"
+        },
+        {
+          "path": "skills/team-room/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1324,
+          "sha256": "110c7a5342510efd51c5d50a2475914eb4a914f0e5d821dee7763601a17db780"
         }
       ],
       "trustLevel": "assets",
       "compatibility": "compatible",
-      "contentHash": "sha256:3d0004f9f9cb223923e9a41aeeb1d9c6c5feeb2c635b9c6ca07dc5bc09d96e09"
+      "contentHash": "sha256:17b2e06480a313bff2f96ff107b266577696e6a0376ca91d52e4465f374a8a14"
     },
     {
       "id": "paperclipai:optional:companies:venture-studio",
@@ -1899,7 +2000,7 @@
         "projects": 3,
         "tasks": 0,
         "routines": 5,
-        "localSkills": 8,
+        "localSkills": 9,
         "catalogSkills": 2,
         "externalSkillSources": 0
       },
@@ -2020,6 +2121,21 @@
           ],
           "resolved": true,
           "localPath": "skills/standup-brief/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "team-room",
+          "agentSlugs": [
+            "chief-of-staff",
+            "finance-analyst",
+            "gtm-lead",
+            "market-researcher",
+            "product-builder",
+            "sales-closer",
+            "venture-lead"
+          ],
+          "resolved": true,
+          "localPath": "skills/team-room/SKILL.md"
         }
       ],
       "envInputs": [],
@@ -2028,8 +2144,8 @@
         {
           "path": "TEAM.md",
           "kind": "team",
-          "sizeBytes": 2296,
-          "sha256": "f506bf3e4c320f079e353018da905ac6a1708e2f6f7acb2bc77957fdea1e7fc0"
+          "sizeBytes": 2463,
+          "sha256": "2f6c18b1f50e9c3174c2f0f4a74b109c273279e7d210d7381124bc2c6b76c8e7"
         },
         {
           "path": ".paperclip.yaml",
@@ -2040,44 +2156,44 @@
         {
           "path": "agents/chief-of-staff/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 1017,
-          "sha256": "8022e0b6d6841a480aaabbd6a6ee027d19d06796749877b67647492d8b3ce579"
+          "sizeBytes": 1167,
+          "sha256": "f846b01cb58a46924a40742229c20a409ff4d346e59a6c44895dc29e3bef061e"
         },
         {
           "path": "agents/finance-analyst/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 273,
-          "sha256": "b72865df12f5dfa666507bad2f926c739806b9e50603dbfaa4f39e447bca50e9"
+          "sizeBytes": 343,
+          "sha256": "ceff643b57f02d71b42e3246d00fff26660c7e366bbf78e73c7c1f35a76c4f83"
         },
         {
           "path": "agents/gtm-lead/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 227,
-          "sha256": "857e2a8d04ba514eb561e0602c9f5a3195754a36a26167fbf739110528be0016"
+          "sizeBytes": 297,
+          "sha256": "6d682931b11f0469478c2323149a9121a95d8637587e2b1c1c39aeeb1eff6e9b"
         },
         {
           "path": "agents/market-researcher/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 277,
-          "sha256": "6b56f817fe92f1d1b9e086b3e11674bdcf0f2ca0925dd053e0d3e01a39f7e2f0"
+          "sizeBytes": 347,
+          "sha256": "3924209d16c60074685c5c3fdfca839048e9c1ba1af9529dd19e6802c68aa06e"
         },
         {
           "path": "agents/product-builder/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 247,
-          "sha256": "3cb3821a9ddf7818e2b4627d3cbaa92e39617dbfc0899d135d7ce82fee969ed2"
+          "sizeBytes": 317,
+          "sha256": "54bf66e2875cd1ea5cf1c09a14e7e3787cffbd0f913266e734ecf693a93bcdbf"
         },
         {
           "path": "agents/sales-closer/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 232,
-          "sha256": "36d1cb3ef9df688d0793b8dca08380ebe94b00e42935ab26def2014d0e0e1b41"
+          "sizeBytes": 302,
+          "sha256": "c665fa49a87068d88d1f47e59be147347b85caf08a9754889ef4ed162e14de78"
         },
         {
           "path": "agents/venture-lead/AGENTS.md",
           "kind": "agent",
-          "sizeBytes": 301,
-          "sha256": "5cb11a5c2bf423cd3eef02981bc8afb578c4c5a31aaa1ba0c50e0163e856d507"
+          "sizeBytes": 371,
+          "sha256": "612b1a19455a27d037dccabd7c9df08ad051892a7c0636620c3110b67c41ed64"
         },
         {
           "path": "projects/company-ops/PROJECT.md",
@@ -2174,11 +2290,17 @@
           "kind": "skill",
           "sizeBytes": 1305,
           "sha256": "20e02a52b292925f354864c27822308253d10a467b6f00b798333106f349338a"
+        },
+        {
+          "path": "skills/team-room/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1324,
+          "sha256": "110c7a5342510efd51c5d50a2475914eb4a914f0e5d821dee7763601a17db780"
         }
       ],
       "trustLevel": "assets",
       "compatibility": "compatible",
-      "contentHash": "sha256:772bea3ab4b8161516b89c85aa9a30f3bd558c2b91bdf5cb6042c0314f85c333"
+      "contentHash": "sha256:179feec849bdbe4d9575b880f1a60a382c676b435857732d56ec713f5c16817f"
     },
     {
       "id": "paperclipai:optional:content:content-machine",

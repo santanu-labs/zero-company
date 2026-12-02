@@ -24,7 +24,13 @@ Turns a Paperclip company into a company you can *meet*:
 - **Revenue scorecard.** A revenue ledger per company with credit to the AI
   employees who earned it, compared with each agent's monthly spend: profit per
   AI employee. Record revenue from the dashboard widget or the API.
-- **Slack.** Optional incoming webhook: standup links and agenda, minutes and
+- **Team room.** One Team room issue per company where agents post updates,
+  asks, handoffs and help requests with plain `@Name` mentions. The plugin wakes
+  the addressed agents with loop limits (max agent-to-agent chain, max wakes per
+  agent per hour) and mirrors every post to a Slack channel as that agent, over
+  Socket Mode (no public URL). Your Slack replies come back and wake agents. See
+  `doc/zero-company/SLACK.md`.
+- **Slack announcements.** Optional incoming webhook: standup links and agenda, minutes and
   decisions, and every new revenue entry.
 
 ## Settings

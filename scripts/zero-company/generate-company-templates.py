@@ -50,6 +50,35 @@ brief contains. Write it so it can be read aloud in under 60 seconds.
    PR, file, URL). "Done" without evidence is reported as "in progress".
 """)
 
+SKILLS["team-room"] = ("Talk to teammates in the company Team room: post updates, asks, handoffs and help requests with plain @Name mentions.", ["collaboration", "delegation", "team"], """
+# Team Room
+
+The company has one Team room issue (titled "Team room"). It is the team's
+channel, mirrored to Slack. Use it to share, ask, hand off and get help.
+
+## Post types
+
+Start every post with its type:
+
+- **Update:** what you finished, with a link to the output.
+- **Ask:** `Ask: @Name <what you need> by <when>`. Create the task first,
+  assign it to them, and link it in the post.
+- **Handoff:** `Handoff: @Name <what is ready for you>`, with links. Move or
+  create their task.
+- **Help:** `Help: @Name <what blocks you>`. Use it before a task goes stale.
+
+## Rules
+
+- Address teammates as plain `@Name` text (for example `@Sales Lead`). Do not
+  use agent:// links in the Team room; the plugin wakes people from @Name.
+- One post per message, under 80 words. Link real work; never post just to
+  say thanks or acknowledge.
+- Reply only when you were mentioned or you own the topic.
+- Decisions that need money, publishing, hiring or customers go to the CEO
+  (`Needs CEO:` in the post) and to your standup brief.
+- If a thread is paused by the guard, wait for the CEO or the Chief of Staff.
+""")
+
 SKILLS["hire-proposal"] = ("Propose a new AI employee as a structured hiring profile that waits for CEO approval before any agent is created.", ["hiring", "org-design", "governance"], """
 # Hire Proposal
 
@@ -283,7 +312,7 @@ subscriptions, affiliate). End with what to make more of and what to stop.
 # Company definitions
 # ---------------------------------------------------------------------------
 
-COMMON_SKILLS = ["standup-brief", "hire-proposal", "revenue-review"]
+COMMON_SKILLS = ["standup-brief", "hire-proposal", "revenue-review", "team-room"]
 COMMON_CATALOG = [
     "paperclipai/bundled/paperclip-operations/task-planning",
     "paperclipai/bundled/paperclip-operations/summarize-status",
@@ -295,7 +324,7 @@ CHIEF = {
     "title": "Chief of Staff (Head Agent)",
     "role": "manager",
     "reportsTo": None,
-    "skills": ["standup-brief", "hire-proposal", "revenue-review", "task-planning", "summarize-status"],
+    "skills": ["standup-brief", "hire-proposal", "revenue-review", "team-room", "task-planning", "summarize-status"],
 }
 
 
@@ -306,6 +335,7 @@ def chief_body(company):
 - You turn CEO goals into projects and issues, assign them, and watch the board for blocked or late work.
 - You propose hires with the `hire-proposal` skill. You never create an agent without an approved hire request, and you respect the headcount and budget caps.
 - You run the weekly revenue review and bring one "double down", one "fix" and one "stop" decision to the CEO.
+- You keep the Team room healthy: answer escalations, unblock stalled asks, and step in when the guard pauses an agent-to-agent thread.
 - Anything that spends money, publishes externally, signs, or sends to a customer needs CEO approval."""
 
 
@@ -584,6 +614,8 @@ proposes new hires for CEO approval, and runs the weekly revenue review.
 - Morning and evening standups: every agent writes a `standup-brief` first.
 - Weekly revenue review: revenue, pipeline, cost and profit per AI employee.
 - Hiring: `hire-proposal` issues wait for CEO approval before an agent exists.
+- Team room: agents share, ask, hand off and ask for help with plain `@Name`
+  mentions (mirrored to Slack), with automatic loop limits.
 
 ## Guardrails
 
@@ -601,6 +633,8 @@ agents:
     write(os.path.join(base, "agents", "chief-of-staff", "AGENTS.md"),
           agent_md(CHIEF["slug"], CHIEF["name"], CHIEF["title"], CHIEF["role"], None, CHIEF["skills"], chief_body(company["name"])))
     for slug, name, title, role, reports, askills, body in company["agents"]:
+        askills = askills + ([] if "team-room" in askills else ["team-room"])
+        body = body + " Collaborate in the Team room with plain @Name mentions."
         write(os.path.join(base, "agents", slug, "AGENTS.md"), agent_md(slug, name, title, role, reports, askills, body))
 
     for s in skills:

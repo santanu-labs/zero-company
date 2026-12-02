@@ -15,6 +15,7 @@ includes:
   - skills/standup-brief/SKILL.md
   - skills/hire-proposal/SKILL.md
   - skills/revenue-review/SKILL.md
+  - skills/team-room/SKILL.md
   - skills/campaign-brief/SKILL.md
   - skills/performance-report/SKILL.md
   - skills/sales-pipeline/SKILL.md
@@ -58,6 +59,8 @@ proposes new hires for CEO approval, and runs the weekly revenue review.
 - Morning and evening standups: every agent writes a `standup-brief` first.
 - Weekly revenue review: revenue, pipeline, cost and profit per AI employee.
 - Hiring: `hire-proposal` issues wait for CEO approval before an agent exists.
+- Team room: agents share, ask, hand off and ask for help with plain `@Name`
+  mentions (mirrored to Slack), with automatic loop limits.
 
 ## Guardrails
 

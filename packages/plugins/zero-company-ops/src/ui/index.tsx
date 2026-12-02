@@ -28,6 +28,7 @@ interface Overview {
     agents: Array<{ agentId: string; name: string; revenueMinor: number; costMinor: number; profitMinor: number }>;
   };
   agents: Array<{ id: string; name: string }>;
+  teamRoom: { issueId: string | null; slack: boolean } | null;
 }
 
 const muted: CSSProperties = { color: "var(--muted-foreground, #888)", fontSize: 12 };
@@ -54,6 +55,7 @@ export function CompanyScorecardWidget({ context }: PluginWidgetProps) {
   const { data, loading, error, refresh } = usePluginData<Overview>("overview", { companyId });
   const startStandup = usePluginAction("start-standup");
   const recordRevenue = usePluginAction("record-revenue");
+  const openTeamRoom = usePluginAction("open-team-room");
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
   const [amount, setAmount] = useState("");
@@ -151,6 +153,35 @@ export function CompanyScorecardWidget({ context }: PluginWidgetProps) {
           <button type="button" style={button} disabled={busy || !amount || !source} onClick={onRecord}>Record revenue</button>
         </div>
       </div>
+      {data.teamRoom ? (
+        <div style={{ display: "grid", gap: 6 }}>
+          <strong>Team room</strong>
+          <div style={muted}>
+            Agents talk here with plain @Name mentions · Slack {data.teamRoom.slack ? "mirrored (Socket Mode)" : "not set up"}
+          </div>
+          <div>
+            <button
+              type="button"
+              style={button}
+              disabled={busy}
+              onClick={async () => {
+                setBusy(true);
+                try {
+                  const room = (await openTeamRoom({ companyId })) as { identifier: string | null };
+                  setMessage(`Team room is ${room.identifier ?? "ready"}.`);
+                  refresh();
+                } catch (err) {
+                  setMessage((err as Error).message);
+                } finally {
+                  setBusy(false);
+                }
+              }}
+            >
+              {data.teamRoom.issueId ? "Show team room" : "Create team room"}
+            </button>
+          </div>
+        </div>
+      ) : null}
       {message ? <div style={muted}>{message}</div> : null}
     </section>
   );

@@ -10,10 +10,12 @@ import {
 } from "@paperclipai/plugin-sdk";
 import { buildBriefing, briefingMarkdown, isHeadAgent, type StandupBriefing } from "./briefing.js";
 import { buildJoinUrl, createLiveKitToken } from "./livekit-token.js";
+import { companyScope, getConfig, hasSecret, resolveSecret } from "./helpers.js";
 import { DEFAULT_CONFIG, PLUGIN_ID, STANDUP_TICK_JOB, type CompanyOpsConfig } from "./manifest.js";
 import { buildScorecard, parseRevenueInput, type RevenueEntry } from "./revenue.js";
 import { dueSlot, localClock, type StandupSlot } from "./schedule.js";
 import { minutesMessage, revenueMessage, standupStartedMessage, type SlackMessage } from "./slack.js";
+import { ensureSlackSockets, ensureTeamRoom, handleTeamComment, stopSlackSockets } from "./team-worker.js";
 
 export const ORIGIN_STANDUP = `plugin:${PLUGIN_ID}:standup` as const;
 export const ORIGIN_REQUEST = `plugin:${PLUGIN_ID}:request` as const;
@@ -41,35 +43,6 @@ export interface StandupRecord {
 // ---------------------------------------------------------------------------
 // Config and state helpers
 // ---------------------------------------------------------------------------
-
-async function getConfig(ctx: PluginContext, companyId: string): Promise<CompanyOpsConfig> {
-  const raw = await ctx.config.get(companyId);
-  return { ...DEFAULT_CONFIG, ...(raw as Partial<CompanyOpsConfig>) };
-}
-
-function hasSecret(value: unknown): boolean {
-  if (typeof value === "string") return value.trim().length > 0;
-  return typeof value === "object" && value !== null && (value as { type?: unknown }).type === "secret_ref";
-}
-
-async function resolveSecret(
-  ctx: PluginContext,
-  value: unknown,
-  companyId: string,
-  configPath: string,
-): Promise<string | null> {
-  if (!hasSecret(value)) return null;
-  try {
-    return await ctx.secrets.resolve(value as Parameters<PluginContext["secrets"]["resolve"]>[0], { companyId, configPath });
-  } catch (error) {
-    ctx.logger.warn(`Could not resolve secret ${configPath}`, { error: String(error) });
-    return null;
-  }
-}
-
-function companyScope(companyId: string, stateKey: string) {
-  return { scopeKind: "company" as const, scopeId: companyId, stateKey };
-}
 
 async function readStandups(ctx: PluginContext, companyId: string): Promise<StandupRecord[]> {
   const value = await ctx.state.get(companyScope(companyId, STANDUPS_KEY));
@@ -456,7 +429,19 @@ const plugin = definePlugin({
 
     ctx.jobs.register(STANDUP_TICK_JOB, async () => {
       await runStandupTick(ctx);
+      // Keep Slack Socket Mode connections up (no-op when already connected).
+      await ensureSlackSockets(ctx);
     });
+
+    ctx.events.on("issue.comment.created", async (event) => {
+      await handleTeamComment(ctx, event);
+    });
+
+    try {
+      await ensureSlackSockets(ctx);
+    } catch (error) {
+      ctx.logger.warn("Slack Socket Mode startup failed", { error: String(error) });
+    }
 
     ctx.data.register("overview", async (params) => {
       const companyId = requireCompanyId(params);
@@ -493,6 +478,12 @@ const plugin = definePlugin({
         joinUrl: active && latest ? await ceoJoinUrl(ctx, config, companyId, latest.roomName) : null,
         scorecard: buildScorecard(ledger, agents, config.currency || DEFAULT_CONFIG.currency),
         agents: agents.filter((agent) => agent.status !== "terminated").map((agent) => ({ id: agent.id, name: agent.name })),
+        teamRoom: config.teamRoomEnabled
+          ? {
+              issueId: (await ctx.state.get(companyScope(companyId, "team-room"))) ?? null,
+              slack: Boolean(config.slackTeamChannelId && hasSecret(config.slackBotToken) && hasSecret(config.slackAppToken)),
+            }
+          : null,
       };
     });
 
@@ -506,6 +497,12 @@ const plugin = definePlugin({
       return { standupId: standup.id, issueId: standup.issueId, joinUrl };
     });
 
+    ctx.actions.register("open-team-room", async (params) => {
+      const companyId = requireCompanyId(params);
+      const room = await ensureTeamRoom(ctx, companyId);
+      return { issueId: room.id, identifier: room.identifier };
+    });
+
     ctx.actions.register("record-revenue", async (params) => {
       const companyId = requireCompanyId(params);
       return { entry: await recordRevenue(ctx, companyId, params, "board") };
@@ -517,6 +514,16 @@ const plugin = definePlugin({
   async onApiRequest(input) {
     if (!pluginCtx) return { status: 503, body: { error: "Plugin not ready" } };
     return handleApiRequest(pluginCtx, input);
+  },
+
+  async onConfigChanged() {
+    if (!pluginCtx) return;
+    stopSlackSockets();
+    await ensureSlackSockets(pluginCtx);
+  },
+
+  async onShutdown() {
+    stopSlackSockets();
   },
 
   async onHealth() {
