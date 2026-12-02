@@ -15,6 +15,12 @@ const EXPECTED_BUNDLED_KEYS = [
 
 const EXPECTED_OPTIONAL_KEYS = [
   "paperclipai/optional/communications/speko-company-phone-agent",
+  "paperclipai/optional/companies/ad-agency",
+  "paperclipai/optional/companies/law-firm",
+  "paperclipai/optional/companies/media-house",
+  "paperclipai/optional/companies/sales-marketing-agency",
+  "paperclipai/optional/companies/software-company",
+  "paperclipai/optional/companies/venture-studio",
   "paperclipai/optional/content/content-machine",
 ];
 
@@ -104,7 +110,9 @@ describe("shipped teams catalog", () => {
       "content-machine/content-lead": { role: "content-strategist", reportsTo: null, skills: ["content-calendar"] },
     };
     const observed: Record<string, unknown> = {};
-    for (const team of catalogTeams) {
+    // zero-company templates under optional/companies are covered by
+    // zero-company-templates.test.ts.
+    for (const team of catalogTeams.filter((entry) => entry.category !== "companies")) {
       for (const file of team.files.filter((entry) => entry.kind === "agent")) {
         const raw = fs.readFileSync(path.join(PACKAGE_DIR, team.path, file.path));
         const { frontmatter } = parseFrontmatterMarkdown(raw.toString("utf8"));

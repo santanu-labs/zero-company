@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "packageName": "@paperclipai/teams-catalog",
   "packageVersion": "0.1.0",
-  "generatedAt": "2026-11-09T20:56:53.242Z",
+  "generatedAt": "2026-12-02T11:11:49.911Z",
   "teams": [
     {
       "id": "paperclipai:bundled:company-defaults:core-exec-team",
@@ -446,6 +446,1739 @@
       "trustLevel": "assets",
       "compatibility": "compatible",
       "contentHash": "sha256:4a38efe38a407db87a6872880aa9c575f39b34dbb8c0c65dbac0d28aec69116c"
+    },
+    {
+      "id": "paperclipai:optional:companies:ad-agency",
+      "key": "paperclipai/optional/companies/ad-agency",
+      "kind": "optional",
+      "category": "companies",
+      "slug": "ad-agency",
+      "name": "Advertising Agency",
+      "description": "An AI advertising agency with creative director, copywriter, media buyer, performance analyst and account manager for paid campaigns.",
+      "path": "catalog/optional/companies/ad-agency",
+      "entrypoint": "TEAM.md",
+      "schema": "agentcompanies/v1",
+      "defaultInstall": false,
+      "recommendedForCompanyTypes": [
+        "agency",
+        "advertising",
+        "marketing"
+      ],
+      "tags": [
+        "advertising",
+        "creative",
+        "paid-media",
+        "performance",
+        "revenue"
+      ],
+      "counts": {
+        "agents": 6,
+        "projects": 3,
+        "tasks": 0,
+        "routines": 4,
+        "localSkills": 6,
+        "catalogSkills": 2,
+        "externalSkillSources": 0
+      },
+      "rootAgentSlugs": [
+        "chief-of-staff"
+      ],
+      "agentSlugs": [
+        "account-manager",
+        "chief-of-staff",
+        "copywriter",
+        "creative-director",
+        "media-buyer",
+        "performance-analyst"
+      ],
+      "projectSlugs": [
+        "campaigns",
+        "company-ops",
+        "new-business"
+      ],
+      "requiredSkills": [
+        {
+          "type": "catalog",
+          "ref": "summarize-status",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "catalogSkillId": "paperclipai:bundled:paperclip-operations:summarize-status",
+          "catalogSkillKey": "paperclipai/bundled/paperclip-operations/summarize-status"
+        },
+        {
+          "type": "catalog",
+          "ref": "task-planning",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "catalogSkillId": "paperclipai:bundled:paperclip-operations:task-planning",
+          "catalogSkillKey": "paperclipai/bundled/paperclip-operations/task-planning"
+        },
+        {
+          "type": "local",
+          "ref": "campaign-brief",
+          "agentSlugs": [
+            "copywriter",
+            "creative-director"
+          ],
+          "resolved": true,
+          "localPath": "skills/campaign-brief/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "hire-proposal",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "localPath": "skills/hire-proposal/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "performance-report",
+          "agentSlugs": [
+            "media-buyer",
+            "performance-analyst"
+          ],
+          "resolved": true,
+          "localPath": "skills/performance-report/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "revenue-review",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "localPath": "skills/revenue-review/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "sales-pipeline",
+          "agentSlugs": [
+            "account-manager"
+          ],
+          "resolved": true,
+          "localPath": "skills/sales-pipeline/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "standup-brief",
+          "agentSlugs": [
+            "account-manager",
+            "chief-of-staff",
+            "copywriter",
+            "creative-director",
+            "media-buyer",
+            "performance-analyst"
+          ],
+          "resolved": true,
+          "localPath": "skills/standup-brief/SKILL.md"
+        }
+      ],
+      "envInputs": [],
+      "sourceRefs": [],
+      "files": [
+        {
+          "path": "TEAM.md",
+          "kind": "team",
+          "sizeBytes": 2138,
+          "sha256": "c188df9f24098b86fc17e2e346da09589e8a91ca3e1e785263d46f3f0ffefd75"
+        },
+        {
+          "path": ".paperclip.yaml",
+          "kind": "extension",
+          "sizeBytes": 92,
+          "sha256": "83106d55dfd2c359093f527ca3f8da91b05df7f4cceff1e84e1ef4a13db9747e"
+        },
+        {
+          "path": "agents/account-manager/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 274,
+          "sha256": "1a3da03ad4f3f7bee76101500e1e9483101c44f84a0206426ab6d4c8c1916b3a"
+        },
+        {
+          "path": "agents/chief-of-staff/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 1003,
+          "sha256": "4c700b2313964247e11f0f779a1d48f389f372c2c4dc49d922ea5f150e8c77de"
+        },
+        {
+          "path": "agents/copywriter/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 254,
+          "sha256": "0571e96b4ee848e36c846bcb76c5937c97c1f868b6c0d5735a7efc84deb0dfdc"
+        },
+        {
+          "path": "agents/creative-director/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 305,
+          "sha256": "0122c84cd524abcac9cc53aa2f79f016219bb896ca06e15901a078f7bbf7b426"
+        },
+        {
+          "path": "agents/media-buyer/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 256,
+          "sha256": "d1ae5a7f0901730a5268bdb3c132da723540b285f3a7d1b97029407e73c53ab9"
+        },
+        {
+          "path": "agents/performance-analyst/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 265,
+          "sha256": "e15da86a425fa49bb9f4f5e8c774a399e1ed6dc99eb589fbfd97ce3da2ebb1ae"
+        },
+        {
+          "path": "projects/campaigns/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 173,
+          "sha256": "e375a67879385468c9a0c3c032c30aedbf383b8b5f15ad61210d3974ab9a5cec"
+        },
+        {
+          "path": "projects/campaigns/tasks/weekly-performance-review/TASK.md",
+          "kind": "task",
+          "sizeBytes": 230,
+          "sha256": "3cad3224fb149ba47ec14362daeced1bb3b3fee02070e85eb79b2e11f0311921"
+        },
+        {
+          "path": "projects/company-ops/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 266,
+          "sha256": "d40a8f04998b0b0ec2a91eb9da926ee441872fae18141fb8ebae1d2bfee7beb2"
+        },
+        {
+          "path": "projects/company-ops/tasks/evening-standup/TASK.md",
+          "kind": "task",
+          "sizeBytes": 282,
+          "sha256": "6bcf3a628710123326e80f5a1acf45e47a73c549965a113d820d579aa148e7a7"
+        },
+        {
+          "path": "projects/company-ops/tasks/morning-standup/TASK.md",
+          "kind": "task",
+          "sizeBytes": 332,
+          "sha256": "0b03ca5871b1c9ff1da225143af721dd4a0722ac49a0f1da501bdf6709e54041"
+        },
+        {
+          "path": "projects/company-ops/tasks/weekly-revenue-review/TASK.md",
+          "kind": "task",
+          "sizeBytes": 282,
+          "sha256": "303797927e8b092eb9031f94bc894ffa6d732f236d4dd6b84355a64296837dfc"
+        },
+        {
+          "path": "projects/new-business/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 151,
+          "sha256": "3e97563be260700597f23759d382047f62392569b99344b22db4b43ba1876d95"
+        },
+        {
+          "path": "skills/campaign-brief/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 566,
+          "sha256": "de5aa3e3db9f472654890d14a866d197c87c1e324e85f8ea728b67245fbb83db"
+        },
+        {
+          "path": "skills/hire-proposal/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1437,
+          "sha256": "bfe8cbeb366275769b09363501aa621311b8ce0126b6a4f9a1e0d86c5ed1d274"
+        },
+        {
+          "path": "skills/performance-report/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 529,
+          "sha256": "afd224a7172d1095e954764ddc2545114897912d0235e5ddafb18dd43897e0c0"
+        },
+        {
+          "path": "skills/revenue-review/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1325,
+          "sha256": "5b491b380763593f22697a9470bfae96b6b25f2b1b721e72c3e484c3981b22ef"
+        },
+        {
+          "path": "skills/sales-pipeline/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 874,
+          "sha256": "12753475e763da40fa8fbeb615c58d149449aaaa305e23d9a5efd6df74b43ecb"
+        },
+        {
+          "path": "skills/standup-brief/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1305,
+          "sha256": "20e02a52b292925f354864c27822308253d10a467b6f00b798333106f349338a"
+        }
+      ],
+      "trustLevel": "assets",
+      "compatibility": "compatible",
+      "contentHash": "sha256:5d6337290b094cd23dc23db764f29aa9953fa1535b09328e1449637d7cf1e1b5"
+    },
+    {
+      "id": "paperclipai:optional:companies:law-firm",
+      "key": "paperclipai/optional/companies/law-firm",
+      "kind": "optional",
+      "category": "companies",
+      "slug": "law-firm",
+      "name": "Law Firm (AI Support Team)",
+      "description": "An AI legal support team for a law practice: research, contract review, intake and business development, with every output a draft for licensed attorney review.",
+      "path": "catalog/optional/companies/law-firm",
+      "entrypoint": "TEAM.md",
+      "schema": "agentcompanies/v1",
+      "defaultInstall": false,
+      "recommendedForCompanyTypes": [
+        "legal",
+        "professional-services"
+      ],
+      "tags": [
+        "legal",
+        "contracts",
+        "research",
+        "intake",
+        "compliance"
+      ],
+      "counts": {
+        "agents": 6,
+        "projects": 3,
+        "tasks": 0,
+        "routines": 4,
+        "localSkills": 7,
+        "catalogSkills": 2,
+        "externalSkillSources": 0
+      },
+      "rootAgentSlugs": [
+        "chief-of-staff"
+      ],
+      "agentSlugs": [
+        "business-developer",
+        "chief-of-staff",
+        "contracts-specialist",
+        "intake-coordinator",
+        "legal-research-lead",
+        "legal-researcher"
+      ],
+      "projectSlugs": [
+        "company-ops",
+        "matters",
+        "practice-growth"
+      ],
+      "requiredSkills": [
+        {
+          "type": "catalog",
+          "ref": "summarize-status",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "catalogSkillId": "paperclipai:bundled:paperclip-operations:summarize-status",
+          "catalogSkillKey": "paperclipai/bundled/paperclip-operations/summarize-status"
+        },
+        {
+          "type": "catalog",
+          "ref": "task-planning",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "catalogSkillId": "paperclipai:bundled:paperclip-operations:task-planning",
+          "catalogSkillKey": "paperclipai/bundled/paperclip-operations/task-planning"
+        },
+        {
+          "type": "local",
+          "ref": "client-intake",
+          "agentSlugs": [
+            "intake-coordinator"
+          ],
+          "resolved": true,
+          "localPath": "skills/client-intake/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "contract-review",
+          "agentSlugs": [
+            "contracts-specialist"
+          ],
+          "resolved": true,
+          "localPath": "skills/contract-review/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "hire-proposal",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "localPath": "skills/hire-proposal/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "legal-research-memo",
+          "agentSlugs": [
+            "legal-research-lead",
+            "legal-researcher"
+          ],
+          "resolved": true,
+          "localPath": "skills/legal-research-memo/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "revenue-review",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "localPath": "skills/revenue-review/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "sales-pipeline",
+          "agentSlugs": [
+            "business-developer"
+          ],
+          "resolved": true,
+          "localPath": "skills/sales-pipeline/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "standup-brief",
+          "agentSlugs": [
+            "business-developer",
+            "chief-of-staff",
+            "contracts-specialist",
+            "intake-coordinator",
+            "legal-research-lead",
+            "legal-researcher"
+          ],
+          "resolved": true,
+          "localPath": "skills/standup-brief/SKILL.md"
+        }
+      ],
+      "envInputs": [],
+      "sourceRefs": [],
+      "files": [
+        {
+          "path": "TEAM.md",
+          "kind": "team",
+          "sizeBytes": 2273,
+          "sha256": "85fa51a53ddbc8ba721574b53da3f8c1a2a408737ab9417cf641ec90bcbae4ac"
+        },
+        {
+          "path": ".paperclip.yaml",
+          "kind": "extension",
+          "sizeBytes": 92,
+          "sha256": "83106d55dfd2c359093f527ca3f8da91b05df7f4cceff1e84e1ef4a13db9747e"
+        },
+        {
+          "path": "agents/business-developer/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 354,
+          "sha256": "60a8400dca9e298f920ea6d76416d699e703fc23f7708842903df9acbd6ae087"
+        },
+        {
+          "path": "agents/chief-of-staff/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 1011,
+          "sha256": "0d0bff841f34ac4b017d36a200b23f0fc83991219f4858b44d9264271c20f748"
+        },
+        {
+          "path": "agents/contracts-specialist/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 288,
+          "sha256": "7ab3c3657388840a6cd73a5737db9c4188cbd46e6190589eb98325301e04a13f"
+        },
+        {
+          "path": "agents/intake-coordinator/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 306,
+          "sha256": "eb72822b172edacc4b543fd1c28af4ae0d07b3ebaa67aafc125d810262a119fc"
+        },
+        {
+          "path": "agents/legal-research-lead/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 355,
+          "sha256": "7d94ea0b26fe87c8f306f6efeb7016a1a762803e8be28dd5008ff85b8be8334b"
+        },
+        {
+          "path": "agents/legal-researcher/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 287,
+          "sha256": "ef0c550e1f6f571386cee078337e3aaa8f59778e7d9b0e841bdf90e8bf52d500"
+        },
+        {
+          "path": "projects/company-ops/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 266,
+          "sha256": "d40a8f04998b0b0ec2a91eb9da926ee441872fae18141fb8ebae1d2bfee7beb2"
+        },
+        {
+          "path": "projects/company-ops/tasks/evening-standup/TASK.md",
+          "kind": "task",
+          "sizeBytes": 282,
+          "sha256": "6bcf3a628710123326e80f5a1acf45e47a73c549965a113d820d579aa148e7a7"
+        },
+        {
+          "path": "projects/company-ops/tasks/morning-standup/TASK.md",
+          "kind": "task",
+          "sizeBytes": 332,
+          "sha256": "0b03ca5871b1c9ff1da225143af721dd4a0722ac49a0f1da501bdf6709e54041"
+        },
+        {
+          "path": "projects/company-ops/tasks/weekly-revenue-review/TASK.md",
+          "kind": "task",
+          "sizeBytes": 282,
+          "sha256": "303797927e8b092eb9031f94bc894ffa6d732f236d4dd6b84355a64296837dfc"
+        },
+        {
+          "path": "projects/matters/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 191,
+          "sha256": "c00dc6c874a5b4d9b80dbfde7d6268d950cbe607a385f81106bd598dbec75135"
+        },
+        {
+          "path": "projects/matters/tasks/weekly-deadline-check/TASK.md",
+          "kind": "task",
+          "sizeBytes": 224,
+          "sha256": "eddf70b15c012ac4a803371e16d6da0924616311d45d739ab6917290225b20e8"
+        },
+        {
+          "path": "projects/practice-growth/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 160,
+          "sha256": "18747a39ddebf8ab726350b3621aace621107ae53bf9242777b053b832d4026d"
+        },
+        {
+          "path": "skills/client-intake/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 612,
+          "sha256": "e9fc5b250284e6a74edb20a5a77a28d86963389594cee5a33dc2728dae501f6b"
+        },
+        {
+          "path": "skills/contract-review/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 664,
+          "sha256": "37c0e08e21935a2168bfd7980e67f7c9a56475f720c7cb8c3dddfaede0c7a91a"
+        },
+        {
+          "path": "skills/hire-proposal/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1437,
+          "sha256": "bfe8cbeb366275769b09363501aa621311b8ce0126b6a4f9a1e0d86c5ed1d274"
+        },
+        {
+          "path": "skills/legal-research-memo/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 684,
+          "sha256": "301cfa3fcdc7b5a0e798838ba2d8b69b21d353e2474b71c7c2c5e87b6e2dd035"
+        },
+        {
+          "path": "skills/revenue-review/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1325,
+          "sha256": "5b491b380763593f22697a9470bfae96b6b25f2b1b721e72c3e484c3981b22ef"
+        },
+        {
+          "path": "skills/sales-pipeline/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 874,
+          "sha256": "12753475e763da40fa8fbeb615c58d149449aaaa305e23d9a5efd6df74b43ecb"
+        },
+        {
+          "path": "skills/standup-brief/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1305,
+          "sha256": "20e02a52b292925f354864c27822308253d10a467b6f00b798333106f349338a"
+        }
+      ],
+      "trustLevel": "assets",
+      "compatibility": "compatible",
+      "contentHash": "sha256:cb0393318e707ca4556b97800da20e82cc75b3ddb473722758a2094aa20e904a"
+    },
+    {
+      "id": "paperclipai:optional:companies:media-house",
+      "key": "paperclipai/optional/companies/media-house",
+      "kind": "optional",
+      "category": "companies",
+      "slug": "media-house",
+      "name": "Media House",
+      "description": "An AI media company: editor in chief, researcher-writer, video producer, social media manager and partnerships lead growing audience and revenue.",
+      "path": "catalog/optional/companies/media-house",
+      "entrypoint": "TEAM.md",
+      "schema": "agentcompanies/v1",
+      "defaultInstall": false,
+      "recommendedForCompanyTypes": [
+        "media",
+        "publishing",
+        "creator"
+      ],
+      "tags": [
+        "media",
+        "content",
+        "video",
+        "social",
+        "audience",
+        "revenue"
+      ],
+      "counts": {
+        "agents": 6,
+        "projects": 3,
+        "tasks": 0,
+        "routines": 5,
+        "localSkills": 7,
+        "catalogSkills": 2,
+        "externalSkillSources": 0
+      },
+      "rootAgentSlugs": [
+        "chief-of-staff"
+      ],
+      "agentSlugs": [
+        "chief-of-staff",
+        "editor-in-chief",
+        "partnerships-lead",
+        "researcher-writer",
+        "social-media-manager",
+        "video-producer"
+      ],
+      "projectSlugs": [
+        "audience-and-revenue",
+        "company-ops",
+        "editorial"
+      ],
+      "requiredSkills": [
+        {
+          "type": "catalog",
+          "ref": "summarize-status",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "catalogSkillId": "paperclipai:bundled:paperclip-operations:summarize-status",
+          "catalogSkillKey": "paperclipai/bundled/paperclip-operations/summarize-status"
+        },
+        {
+          "type": "catalog",
+          "ref": "task-planning",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "catalogSkillId": "paperclipai:bundled:paperclip-operations:task-planning",
+          "catalogSkillKey": "paperclipai/bundled/paperclip-operations/task-planning"
+        },
+        {
+          "type": "local",
+          "ref": "audience-report",
+          "agentSlugs": [
+            "partnerships-lead",
+            "social-media-manager"
+          ],
+          "resolved": true,
+          "localPath": "skills/audience-report/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "editorial-calendar",
+          "agentSlugs": [
+            "editor-in-chief"
+          ],
+          "resolved": true,
+          "localPath": "skills/editorial-calendar/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "hire-proposal",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "localPath": "skills/hire-proposal/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "revenue-review",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "localPath": "skills/revenue-review/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "sales-pipeline",
+          "agentSlugs": [
+            "partnerships-lead"
+          ],
+          "resolved": true,
+          "localPath": "skills/sales-pipeline/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "standup-brief",
+          "agentSlugs": [
+            "chief-of-staff",
+            "editor-in-chief",
+            "partnerships-lead",
+            "researcher-writer",
+            "social-media-manager",
+            "video-producer"
+          ],
+          "resolved": true,
+          "localPath": "skills/standup-brief/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "story-brief",
+          "agentSlugs": [
+            "editor-in-chief",
+            "researcher-writer",
+            "video-producer"
+          ],
+          "resolved": true,
+          "localPath": "skills/story-brief/SKILL.md"
+        }
+      ],
+      "envInputs": [],
+      "sourceRefs": [],
+      "files": [
+        {
+          "path": "TEAM.md",
+          "kind": "team",
+          "sizeBytes": 2223,
+          "sha256": "f9d4cfff6fcbcdf3e40bbee7c2e20b1575782baafeff029cacf5555526adab37"
+        },
+        {
+          "path": ".paperclip.yaml",
+          "kind": "extension",
+          "sizeBytes": 92,
+          "sha256": "83106d55dfd2c359093f527ca3f8da91b05df7f4cceff1e84e1ef4a13db9747e"
+        },
+        {
+          "path": "agents/chief-of-staff/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 996,
+          "sha256": "9812db87495be431715be7c22aed8a6c1f32b5c409e74cc87aa9506c39622741"
+        },
+        {
+          "path": "agents/editor-in-chief/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 315,
+          "sha256": "05e024555786e8fd3e1737037d217d07694fb1176a5f514dab78f9405d099991"
+        },
+        {
+          "path": "agents/partnerships-lead/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 306,
+          "sha256": "732454b0178e61ffadea6b745e06457b256d2a0f2f5d16a21dab0cad47fb160d"
+        },
+        {
+          "path": "agents/researcher-writer/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 270,
+          "sha256": "7091a5ed5ab049516b907c3ba2e4213a1305f8864dc542c958f93ba447123db7"
+        },
+        {
+          "path": "agents/social-media-manager/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 280,
+          "sha256": "36208e4295d94b0f7173b3051196d892ddefc0bfe839360ff516e91bc03e3bcd"
+        },
+        {
+          "path": "agents/video-producer/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 243,
+          "sha256": "d4ba88e89e1ccf317dc5a32cb479e2b220896305bf4c668a623672973a2a8bc8"
+        },
+        {
+          "path": "projects/audience-and-revenue/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 181,
+          "sha256": "2e40782a4c2f967e3e8b902deb551bb5d97f150f2ce4ab479ed856220c3c15be"
+        },
+        {
+          "path": "projects/audience-and-revenue/tasks/weekly-audience-report/TASK.md",
+          "kind": "task",
+          "sizeBytes": 233,
+          "sha256": "260e939c7c87518eb83b0ef193a88c08cfe4e0e614ebc96794c3b96ba51cbd79"
+        },
+        {
+          "path": "projects/company-ops/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 266,
+          "sha256": "d40a8f04998b0b0ec2a91eb9da926ee441872fae18141fb8ebae1d2bfee7beb2"
+        },
+        {
+          "path": "projects/company-ops/tasks/evening-standup/TASK.md",
+          "kind": "task",
+          "sizeBytes": 282,
+          "sha256": "6bcf3a628710123326e80f5a1acf45e47a73c549965a113d820d579aa148e7a7"
+        },
+        {
+          "path": "projects/company-ops/tasks/morning-standup/TASK.md",
+          "kind": "task",
+          "sizeBytes": 332,
+          "sha256": "0b03ca5871b1c9ff1da225143af721dd4a0722ac49a0f1da501bdf6709e54041"
+        },
+        {
+          "path": "projects/company-ops/tasks/weekly-revenue-review/TASK.md",
+          "kind": "task",
+          "sizeBytes": 282,
+          "sha256": "303797927e8b092eb9031f94bc894ffa6d732f236d4dd6b84355a64296837dfc"
+        },
+        {
+          "path": "projects/editorial/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 173,
+          "sha256": "86fd34ca0dc882e287ed3f2e0395797afb0d9ed2f15448f1f10d59435ec415de"
+        },
+        {
+          "path": "projects/editorial/tasks/weekly-editorial-planning/TASK.md",
+          "kind": "task",
+          "sizeBytes": 217,
+          "sha256": "dde1c19c785ebb4662627b212ad9b5b72015e19423f97500b282988aba2937ad"
+        },
+        {
+          "path": "skills/audience-report/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 442,
+          "sha256": "3f7eefc0f06fdfd2b36aff5bc75dddb99e82b5d8e1ef63a6d186a138330215a7"
+        },
+        {
+          "path": "skills/editorial-calendar/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 563,
+          "sha256": "ce386a6d308a2c1b2fa3c9dca2968055f1c46c968e0052d09418a4a7db40f28b"
+        },
+        {
+          "path": "skills/hire-proposal/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1437,
+          "sha256": "bfe8cbeb366275769b09363501aa621311b8ce0126b6a4f9a1e0d86c5ed1d274"
+        },
+        {
+          "path": "skills/revenue-review/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1325,
+          "sha256": "5b491b380763593f22697a9470bfae96b6b25f2b1b721e72c3e484c3981b22ef"
+        },
+        {
+          "path": "skills/sales-pipeline/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 874,
+          "sha256": "12753475e763da40fa8fbeb615c58d149449aaaa305e23d9a5efd6df74b43ecb"
+        },
+        {
+          "path": "skills/standup-brief/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1305,
+          "sha256": "20e02a52b292925f354864c27822308253d10a467b6f00b798333106f349338a"
+        },
+        {
+          "path": "skills/story-brief/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 467,
+          "sha256": "9bcb9875d0d459c69383b1528592ba7e67b633c64a1a709a9877f5ade5ac0180"
+        }
+      ],
+      "trustLevel": "assets",
+      "compatibility": "compatible",
+      "contentHash": "sha256:d5b8e3f877729c50ef8ff2148bd1f38d92a1490762274ff5b6ee1c011ead367f"
+    },
+    {
+      "id": "paperclipai:optional:companies:sales-marketing-agency",
+      "key": "paperclipai/optional/companies/sales-marketing-agency",
+      "kind": "optional",
+      "category": "companies",
+      "slug": "sales-marketing-agency",
+      "name": "Sales and Marketing Agency",
+      "description": "An AI sales and marketing agency that finds clients, runs campaigns, content and SEO for them, and reports results and revenue.",
+      "path": "catalog/optional/companies/sales-marketing-agency",
+      "entrypoint": "TEAM.md",
+      "schema": "agentcompanies/v1",
+      "defaultInstall": false,
+      "recommendedForCompanyTypes": [
+        "agency",
+        "marketing",
+        "sales"
+      ],
+      "tags": [
+        "marketing",
+        "sales",
+        "agency",
+        "seo",
+        "content",
+        "revenue"
+      ],
+      "counts": {
+        "agents": 6,
+        "projects": 3,
+        "tasks": 0,
+        "routines": 5,
+        "localSkills": 7,
+        "catalogSkills": 2,
+        "externalSkillSources": 0
+      },
+      "rootAgentSlugs": [
+        "chief-of-staff"
+      ],
+      "agentSlugs": [
+        "account-manager",
+        "business-developer",
+        "chief-of-staff",
+        "content-strategist",
+        "head-of-marketing",
+        "seo-specialist"
+      ],
+      "projectSlugs": [
+        "client-delivery",
+        "company-ops",
+        "new-business"
+      ],
+      "requiredSkills": [
+        {
+          "type": "catalog",
+          "ref": "summarize-status",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "catalogSkillId": "paperclipai:bundled:paperclip-operations:summarize-status",
+          "catalogSkillKey": "paperclipai/bundled/paperclip-operations/summarize-status"
+        },
+        {
+          "type": "catalog",
+          "ref": "task-planning",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "catalogSkillId": "paperclipai:bundled:paperclip-operations:task-planning",
+          "catalogSkillKey": "paperclipai/bundled/paperclip-operations/task-planning"
+        },
+        {
+          "type": "local",
+          "ref": "campaign-brief",
+          "agentSlugs": [
+            "content-strategist",
+            "head-of-marketing"
+          ],
+          "resolved": true,
+          "localPath": "skills/campaign-brief/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "gtm-plan",
+          "agentSlugs": [
+            "head-of-marketing"
+          ],
+          "resolved": true,
+          "localPath": "skills/gtm-plan/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "hire-proposal",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "localPath": "skills/hire-proposal/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "performance-report",
+          "agentSlugs": [
+            "account-manager",
+            "seo-specialist"
+          ],
+          "resolved": true,
+          "localPath": "skills/performance-report/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "revenue-review",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "localPath": "skills/revenue-review/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "sales-pipeline",
+          "agentSlugs": [
+            "business-developer"
+          ],
+          "resolved": true,
+          "localPath": "skills/sales-pipeline/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "standup-brief",
+          "agentSlugs": [
+            "account-manager",
+            "business-developer",
+            "chief-of-staff",
+            "content-strategist",
+            "head-of-marketing",
+            "seo-specialist"
+          ],
+          "resolved": true,
+          "localPath": "skills/standup-brief/SKILL.md"
+        }
+      ],
+      "envInputs": [],
+      "sourceRefs": [],
+      "files": [
+        {
+          "path": "TEAM.md",
+          "kind": "team",
+          "sizeBytes": 2235,
+          "sha256": "dbb149cede7e21912d8cf15447b4204b0481107c12ef31157a039c9f9a3ee067"
+        },
+        {
+          "path": ".paperclip.yaml",
+          "kind": "extension",
+          "sizeBytes": 92,
+          "sha256": "83106d55dfd2c359093f527ca3f8da91b05df7f4cceff1e84e1ef4a13db9747e"
+        },
+        {
+          "path": "agents/account-manager/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 280,
+          "sha256": "d14231ba25d19c3876b2348f225b7f1cf176b8a740292af046f25a3831d776a0"
+        },
+        {
+          "path": "agents/business-developer/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 265,
+          "sha256": "7828e9911964c30beaf62491dfe914a19cc70d9dbe6a7f418e131bf4a10b9893"
+        },
+        {
+          "path": "agents/chief-of-staff/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 1011,
+          "sha256": "87a38f1d2babcd005910b7bbd623fc6a888ce2bdd516f2c6327c295e2e04845a"
+        },
+        {
+          "path": "agents/content-strategist/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 295,
+          "sha256": "21f5d18adfd35c14efa4a2dc2554381a9b3abedfec722d565bf4982eef8062c2"
+        },
+        {
+          "path": "agents/head-of-marketing/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 321,
+          "sha256": "a8989614f7bba2e9261becd3d91f49b8ab0ba79b71b8682741b383bbffdf4848"
+        },
+        {
+          "path": "agents/seo-specialist/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 274,
+          "sha256": "da6a4654286b179fc1d6aa3ad1dbe721809e16f64b96e3b43f02e77db450510d"
+        },
+        {
+          "path": "projects/client-delivery/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 197,
+          "sha256": "683b2d72497a8bfadeffa64388cf157e5a524015648a1b7b358a9fe556b1852d"
+        },
+        {
+          "path": "projects/client-delivery/tasks/weekly-client-report/TASK.md",
+          "kind": "task",
+          "sizeBytes": 226,
+          "sha256": "e8bea5d8443f6d412f82862454b37cf74c683df3d711984961c09f8918284d40"
+        },
+        {
+          "path": "projects/company-ops/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 266,
+          "sha256": "d40a8f04998b0b0ec2a91eb9da926ee441872fae18141fb8ebae1d2bfee7beb2"
+        },
+        {
+          "path": "projects/company-ops/tasks/evening-standup/TASK.md",
+          "kind": "task",
+          "sizeBytes": 282,
+          "sha256": "6bcf3a628710123326e80f5a1acf45e47a73c549965a113d820d579aa148e7a7"
+        },
+        {
+          "path": "projects/company-ops/tasks/morning-standup/TASK.md",
+          "kind": "task",
+          "sizeBytes": 332,
+          "sha256": "0b03ca5871b1c9ff1da225143af721dd4a0722ac49a0f1da501bdf6709e54041"
+        },
+        {
+          "path": "projects/company-ops/tasks/weekly-revenue-review/TASK.md",
+          "kind": "task",
+          "sizeBytes": 282,
+          "sha256": "303797927e8b092eb9031f94bc894ffa6d732f236d4dd6b84355a64296837dfc"
+        },
+        {
+          "path": "projects/new-business/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 162,
+          "sha256": "d326f7784a10ec00bd209334ac5a3b81ad0b8aad4eb71bfb1dd612dffcc695b7"
+        },
+        {
+          "path": "projects/new-business/tasks/weekly-pipeline-review/TASK.md",
+          "kind": "task",
+          "sizeBytes": 226,
+          "sha256": "6df28cce2e8b62382a769bc5b2161cba04f88bb14c1037057eac7631a95a5048"
+        },
+        {
+          "path": "skills/campaign-brief/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 566,
+          "sha256": "de5aa3e3db9f472654890d14a866d197c87c1e324e85f8ea728b67245fbb83db"
+        },
+        {
+          "path": "skills/gtm-plan/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1122,
+          "sha256": "d259fe128f5bc00da6e1e295f90e00e92ce12d5085415c44b0ad1314e4060f41"
+        },
+        {
+          "path": "skills/hire-proposal/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1437,
+          "sha256": "bfe8cbeb366275769b09363501aa621311b8ce0126b6a4f9a1e0d86c5ed1d274"
+        },
+        {
+          "path": "skills/performance-report/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 529,
+          "sha256": "afd224a7172d1095e954764ddc2545114897912d0235e5ddafb18dd43897e0c0"
+        },
+        {
+          "path": "skills/revenue-review/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1325,
+          "sha256": "5b491b380763593f22697a9470bfae96b6b25f2b1b721e72c3e484c3981b22ef"
+        },
+        {
+          "path": "skills/sales-pipeline/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 874,
+          "sha256": "12753475e763da40fa8fbeb615c58d149449aaaa305e23d9a5efd6df74b43ecb"
+        },
+        {
+          "path": "skills/standup-brief/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1305,
+          "sha256": "20e02a52b292925f354864c27822308253d10a467b6f00b798333106f349338a"
+        }
+      ],
+      "trustLevel": "assets",
+      "compatibility": "compatible",
+      "contentHash": "sha256:cf14c1427f88063f725027d89c4dda517abb5c5da0dffe4e0734625654df3df1"
+    },
+    {
+      "id": "paperclipai:optional:companies:software-company",
+      "key": "paperclipai/optional/companies/software-company",
+      "kind": "optional",
+      "category": "companies",
+      "slug": "software-company",
+      "name": "Software Company",
+      "description": "A complete AI software company: chief of staff, CTO, product manager, engineer, QA, growth marketer and sales lead, wired for standups and revenue.",
+      "path": "catalog/optional/companies/software-company",
+      "entrypoint": "TEAM.md",
+      "schema": "agentcompanies/v1",
+      "defaultInstall": false,
+      "recommendedForCompanyTypes": [
+        "software",
+        "saas",
+        "startup"
+      ],
+      "tags": [
+        "software",
+        "saas",
+        "engineering",
+        "gtm",
+        "revenue"
+      ],
+      "counts": {
+        "agents": 7,
+        "projects": 3,
+        "tasks": 0,
+        "routines": 5,
+        "localSkills": 6,
+        "catalogSkills": 4,
+        "externalSkillSources": 0
+      },
+      "rootAgentSlugs": [
+        "chief-of-staff"
+      ],
+      "agentSlugs": [
+        "chief-of-staff",
+        "cto",
+        "growth-marketer",
+        "product-manager",
+        "qa",
+        "sales-lead",
+        "senior-engineer"
+      ],
+      "projectSlugs": [
+        "company-ops",
+        "go-to-market",
+        "product"
+      ],
+      "requiredSkills": [
+        {
+          "type": "catalog",
+          "ref": "github-pr-workflow",
+          "agentSlugs": [
+            "cto",
+            "senior-engineer"
+          ],
+          "resolved": true,
+          "catalogSkillId": "paperclipai:bundled:software-development:github-pr-workflow",
+          "catalogSkillKey": "paperclipai/bundled/software-development/github-pr-workflow"
+        },
+        {
+          "type": "catalog",
+          "ref": "qa-acceptance",
+          "agentSlugs": [
+            "qa"
+          ],
+          "resolved": true,
+          "catalogSkillId": "paperclipai:bundled:quality:qa-acceptance",
+          "catalogSkillKey": "paperclipai/bundled/quality/qa-acceptance"
+        },
+        {
+          "type": "catalog",
+          "ref": "summarize-status",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "catalogSkillId": "paperclipai:bundled:paperclip-operations:summarize-status",
+          "catalogSkillKey": "paperclipai/bundled/paperclip-operations/summarize-status"
+        },
+        {
+          "type": "catalog",
+          "ref": "task-planning",
+          "agentSlugs": [
+            "chief-of-staff",
+            "cto"
+          ],
+          "resolved": true,
+          "catalogSkillId": "paperclipai:bundled:paperclip-operations:task-planning",
+          "catalogSkillKey": "paperclipai/bundled/paperclip-operations/task-planning"
+        },
+        {
+          "type": "local",
+          "ref": "gtm-plan",
+          "agentSlugs": [
+            "growth-marketer"
+          ],
+          "resolved": true,
+          "localPath": "skills/gtm-plan/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "hire-proposal",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "localPath": "skills/hire-proposal/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "mvp-spec",
+          "agentSlugs": [
+            "product-manager"
+          ],
+          "resolved": true,
+          "localPath": "skills/mvp-spec/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "revenue-review",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "localPath": "skills/revenue-review/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "sales-pipeline",
+          "agentSlugs": [
+            "sales-lead"
+          ],
+          "resolved": true,
+          "localPath": "skills/sales-pipeline/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "standup-brief",
+          "agentSlugs": [
+            "chief-of-staff",
+            "cto",
+            "growth-marketer",
+            "product-manager",
+            "qa",
+            "sales-lead",
+            "senior-engineer"
+          ],
+          "resolved": true,
+          "localPath": "skills/standup-brief/SKILL.md"
+        }
+      ],
+      "envInputs": [],
+      "sourceRefs": [],
+      "files": [
+        {
+          "path": "TEAM.md",
+          "kind": "team",
+          "sizeBytes": 2269,
+          "sha256": "8021b388a5f637809b6c3dc4adae75da34a2974804f10d07437ad2d1be985d1e"
+        },
+        {
+          "path": ".paperclip.yaml",
+          "kind": "extension",
+          "sizeBytes": 92,
+          "sha256": "83106d55dfd2c359093f527ca3f8da91b05df7f4cceff1e84e1ef4a13db9747e"
+        },
+        {
+          "path": "agents/chief-of-staff/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 1001,
+          "sha256": "8fa4dd3b763252ab4297f099cf75ea05c9ee519a2f2377842efb665d3d6e91ef"
+        },
+        {
+          "path": "agents/cto/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 353,
+          "sha256": "071828f6ca6e95fd64524e567354f64e0b6a9a0af29489f1fb80ae8ead58bfce"
+        },
+        {
+          "path": "agents/growth-marketer/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 302,
+          "sha256": "9a40fa0dc9ddf3a0ec5649e85597eb0af05ed0572dc6c8c093a85d0139bbb5a0"
+        },
+        {
+          "path": "agents/product-manager/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 308,
+          "sha256": "f201a9f51befc3b44ce21defbb9c6a90a509a6d71ab923cf4035ef94889440c4"
+        },
+        {
+          "path": "agents/qa/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 201,
+          "sha256": "5b46c7fa169be4b69c4e920c8845e850b5e57800f1b915a6d0470463cc00d354"
+        },
+        {
+          "path": "agents/sales-lead/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 258,
+          "sha256": "e35fe42477368e90941320a8a690568f977c5d14e1cadd0ff1774ea1f118794f"
+        },
+        {
+          "path": "agents/senior-engineer/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 280,
+          "sha256": "21600d58ba77f9ba73e59d1036a1cc2fef3a5e81042e1639932002cefc497892"
+        },
+        {
+          "path": "projects/company-ops/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 266,
+          "sha256": "d40a8f04998b0b0ec2a91eb9da926ee441872fae18141fb8ebae1d2bfee7beb2"
+        },
+        {
+          "path": "projects/company-ops/tasks/evening-standup/TASK.md",
+          "kind": "task",
+          "sizeBytes": 282,
+          "sha256": "6bcf3a628710123326e80f5a1acf45e47a73c549965a113d820d579aa148e7a7"
+        },
+        {
+          "path": "projects/company-ops/tasks/morning-standup/TASK.md",
+          "kind": "task",
+          "sizeBytes": 332,
+          "sha256": "0b03ca5871b1c9ff1da225143af721dd4a0722ac49a0f1da501bdf6709e54041"
+        },
+        {
+          "path": "projects/company-ops/tasks/weekly-revenue-review/TASK.md",
+          "kind": "task",
+          "sizeBytes": 282,
+          "sha256": "303797927e8b092eb9031f94bc894ffa6d732f236d4dd6b84355a64296837dfc"
+        },
+        {
+          "path": "projects/go-to-market/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 189,
+          "sha256": "d31b1643cdbed963b8f636bc78f64cf508c2295ffafb3490a1886c2cf9c3b020"
+        },
+        {
+          "path": "projects/go-to-market/tasks/weekly-pipeline-review/TASK.md",
+          "kind": "task",
+          "sizeBytes": 239,
+          "sha256": "057d01a049c1cc25d3dfb55df26ce722c474a9292ae474761574e84b8159984b"
+        },
+        {
+          "path": "projects/product/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 161,
+          "sha256": "2377c0ce3fd745b4b148f844a0b8764a0f291a170123eda729058ae63ae5d672"
+        },
+        {
+          "path": "projects/product/tasks/weekly-release-review/TASK.md",
+          "kind": "task",
+          "sizeBytes": 199,
+          "sha256": "87619330bffc88dc33842552dac7b4da54e00e323d34777f0d501a65c7ada6e7"
+        },
+        {
+          "path": "skills/gtm-plan/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1122,
+          "sha256": "d259fe128f5bc00da6e1e295f90e00e92ce12d5085415c44b0ad1314e4060f41"
+        },
+        {
+          "path": "skills/hire-proposal/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1437,
+          "sha256": "bfe8cbeb366275769b09363501aa621311b8ce0126b6a4f9a1e0d86c5ed1d274"
+        },
+        {
+          "path": "skills/mvp-spec/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 562,
+          "sha256": "c24be143c09e93c0d2664a93b9aaf894bb6392d35d7f408c39e9a5544d67d84a"
+        },
+        {
+          "path": "skills/revenue-review/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1325,
+          "sha256": "5b491b380763593f22697a9470bfae96b6b25f2b1b721e72c3e484c3981b22ef"
+        },
+        {
+          "path": "skills/sales-pipeline/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 874,
+          "sha256": "12753475e763da40fa8fbeb615c58d149449aaaa305e23d9a5efd6df74b43ecb"
+        },
+        {
+          "path": "skills/standup-brief/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1305,
+          "sha256": "20e02a52b292925f354864c27822308253d10a467b6f00b798333106f349338a"
+        }
+      ],
+      "trustLevel": "assets",
+      "compatibility": "compatible",
+      "contentHash": "sha256:3d0004f9f9cb223923e9a41aeeb1d9c6c5feeb2c635b9c6ca07dc5bc09d96e09"
+    },
+    {
+      "id": "paperclipai:optional:companies:venture-studio",
+      "key": "paperclipai/optional/companies/venture-studio",
+      "kind": "optional",
+      "category": "companies",
+      "slug": "venture-studio",
+      "name": "Venture Studio (Idea to Revenue)",
+      "description": "An AI venture studio that runs the full pipeline from brainstorm to validation, MVP, go-to-market and sales, measured by real revenue.",
+      "path": "catalog/optional/companies/venture-studio",
+      "entrypoint": "TEAM.md",
+      "schema": "agentcompanies/v1",
+      "defaultInstall": false,
+      "recommendedForCompanyTypes": [
+        "startup",
+        "venture-studio",
+        "any"
+      ],
+      "tags": [
+        "ideation",
+        "validation",
+        "mvp",
+        "gtm",
+        "sales",
+        "revenue"
+      ],
+      "counts": {
+        "agents": 7,
+        "projects": 3,
+        "tasks": 0,
+        "routines": 5,
+        "localSkills": 8,
+        "catalogSkills": 2,
+        "externalSkillSources": 0
+      },
+      "rootAgentSlugs": [
+        "chief-of-staff"
+      ],
+      "agentSlugs": [
+        "chief-of-staff",
+        "finance-analyst",
+        "gtm-lead",
+        "market-researcher",
+        "product-builder",
+        "sales-closer",
+        "venture-lead"
+      ],
+      "projectSlugs": [
+        "company-ops",
+        "idea-pipeline",
+        "launch-and-sales"
+      ],
+      "requiredSkills": [
+        {
+          "type": "catalog",
+          "ref": "summarize-status",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "catalogSkillId": "paperclipai:bundled:paperclip-operations:summarize-status",
+          "catalogSkillKey": "paperclipai/bundled/paperclip-operations/summarize-status"
+        },
+        {
+          "type": "catalog",
+          "ref": "task-planning",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "catalogSkillId": "paperclipai:bundled:paperclip-operations:task-planning",
+          "catalogSkillKey": "paperclipai/bundled/paperclip-operations/task-planning"
+        },
+        {
+          "type": "local",
+          "ref": "gtm-plan",
+          "agentSlugs": [
+            "gtm-lead"
+          ],
+          "resolved": true,
+          "localPath": "skills/gtm-plan/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "hire-proposal",
+          "agentSlugs": [
+            "chief-of-staff"
+          ],
+          "resolved": true,
+          "localPath": "skills/hire-proposal/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "idea-brainstorm",
+          "agentSlugs": [
+            "venture-lead"
+          ],
+          "resolved": true,
+          "localPath": "skills/idea-brainstorm/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "idea-validation",
+          "agentSlugs": [
+            "market-researcher",
+            "venture-lead"
+          ],
+          "resolved": true,
+          "localPath": "skills/idea-validation/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "mvp-spec",
+          "agentSlugs": [
+            "product-builder"
+          ],
+          "resolved": true,
+          "localPath": "skills/mvp-spec/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "revenue-review",
+          "agentSlugs": [
+            "chief-of-staff",
+            "finance-analyst"
+          ],
+          "resolved": true,
+          "localPath": "skills/revenue-review/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "sales-pipeline",
+          "agentSlugs": [
+            "sales-closer"
+          ],
+          "resolved": true,
+          "localPath": "skills/sales-pipeline/SKILL.md"
+        },
+        {
+          "type": "local",
+          "ref": "standup-brief",
+          "agentSlugs": [
+            "chief-of-staff",
+            "finance-analyst",
+            "gtm-lead",
+            "market-researcher",
+            "product-builder",
+            "sales-closer",
+            "venture-lead"
+          ],
+          "resolved": true,
+          "localPath": "skills/standup-brief/SKILL.md"
+        }
+      ],
+      "envInputs": [],
+      "sourceRefs": [],
+      "files": [
+        {
+          "path": "TEAM.md",
+          "kind": "team",
+          "sizeBytes": 2296,
+          "sha256": "f506bf3e4c320f079e353018da905ac6a1708e2f6f7acb2bc77957fdea1e7fc0"
+        },
+        {
+          "path": ".paperclip.yaml",
+          "kind": "extension",
+          "sizeBytes": 92,
+          "sha256": "83106d55dfd2c359093f527ca3f8da91b05df7f4cceff1e84e1ef4a13db9747e"
+        },
+        {
+          "path": "agents/chief-of-staff/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 1017,
+          "sha256": "8022e0b6d6841a480aaabbd6a6ee027d19d06796749877b67647492d8b3ce579"
+        },
+        {
+          "path": "agents/finance-analyst/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 273,
+          "sha256": "b72865df12f5dfa666507bad2f926c739806b9e50603dbfaa4f39e447bca50e9"
+        },
+        {
+          "path": "agents/gtm-lead/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 227,
+          "sha256": "857e2a8d04ba514eb561e0602c9f5a3195754a36a26167fbf739110528be0016"
+        },
+        {
+          "path": "agents/market-researcher/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 277,
+          "sha256": "6b56f817fe92f1d1b9e086b3e11674bdcf0f2ca0925dd053e0d3e01a39f7e2f0"
+        },
+        {
+          "path": "agents/product-builder/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 247,
+          "sha256": "3cb3821a9ddf7818e2b4627d3cbaa92e39617dbfc0899d135d7ce82fee969ed2"
+        },
+        {
+          "path": "agents/sales-closer/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 232,
+          "sha256": "36d1cb3ef9df688d0793b8dca08380ebe94b00e42935ab26def2014d0e0e1b41"
+        },
+        {
+          "path": "agents/venture-lead/AGENTS.md",
+          "kind": "agent",
+          "sizeBytes": 301,
+          "sha256": "5cb11a5c2bf423cd3eef02981bc8afb578c4c5a31aaa1ba0c50e0163e856d507"
+        },
+        {
+          "path": "projects/company-ops/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 266,
+          "sha256": "d40a8f04998b0b0ec2a91eb9da926ee441872fae18141fb8ebae1d2bfee7beb2"
+        },
+        {
+          "path": "projects/company-ops/tasks/evening-standup/TASK.md",
+          "kind": "task",
+          "sizeBytes": 282,
+          "sha256": "6bcf3a628710123326e80f5a1acf45e47a73c549965a113d820d579aa148e7a7"
+        },
+        {
+          "path": "projects/company-ops/tasks/morning-standup/TASK.md",
+          "kind": "task",
+          "sizeBytes": 332,
+          "sha256": "0b03ca5871b1c9ff1da225143af721dd4a0722ac49a0f1da501bdf6709e54041"
+        },
+        {
+          "path": "projects/company-ops/tasks/weekly-revenue-review/TASK.md",
+          "kind": "task",
+          "sizeBytes": 282,
+          "sha256": "303797927e8b092eb9031f94bc894ffa6d732f236d4dd6b84355a64296837dfc"
+        },
+        {
+          "path": "projects/idea-pipeline/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 288,
+          "sha256": "d20ec2e27e832341896d73902a58e250e600eb1fb945654b2731e50a583b4e3a"
+        },
+        {
+          "path": "projects/idea-pipeline/tasks/weekly-idea-review/TASK.md",
+          "kind": "task",
+          "sizeBytes": 247,
+          "sha256": "17ffbccdd204ea7d442b2643efdb633d2bd2af6f13b3959967715eaa79c45f26"
+        },
+        {
+          "path": "projects/launch-and-sales/PROJECT.md",
+          "kind": "project",
+          "sizeBytes": 202,
+          "sha256": "0e227189734f036d149a9c92d8ca22210911ef14085f5aaa4da49b4381222396"
+        },
+        {
+          "path": "projects/launch-and-sales/tasks/weekly-pipeline-review/TASK.md",
+          "kind": "task",
+          "sizeBytes": 224,
+          "sha256": "17918c3c3262ca2e95282d65035f882da63f32e3a16eb39aa42b547bd1822dd8"
+        },
+        {
+          "path": "skills/gtm-plan/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1122,
+          "sha256": "d259fe128f5bc00da6e1e295f90e00e92ce12d5085415c44b0ad1314e4060f41"
+        },
+        {
+          "path": "skills/hire-proposal/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1437,
+          "sha256": "bfe8cbeb366275769b09363501aa621311b8ce0126b6a4f9a1e0d86c5ed1d274"
+        },
+        {
+          "path": "skills/idea-brainstorm/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 854,
+          "sha256": "8f93df25cb08f04bdf27d8369f388f0e0b3f2db80970d92ee606c41b39f55d23"
+        },
+        {
+          "path": "skills/idea-validation/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 742,
+          "sha256": "1c09c102cb4f8667f895364ae01bc5469972e042f127ea73eb7251b6281d0737"
+        },
+        {
+          "path": "skills/mvp-spec/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 562,
+          "sha256": "c24be143c09e93c0d2664a93b9aaf894bb6392d35d7f408c39e9a5544d67d84a"
+        },
+        {
+          "path": "skills/revenue-review/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1325,
+          "sha256": "5b491b380763593f22697a9470bfae96b6b25f2b1b721e72c3e484c3981b22ef"
+        },
+        {
+          "path": "skills/sales-pipeline/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 874,
+          "sha256": "12753475e763da40fa8fbeb615c58d149449aaaa305e23d9a5efd6df74b43ecb"
+        },
+        {
+          "path": "skills/standup-brief/SKILL.md",
+          "kind": "skill",
+          "sizeBytes": 1305,
+          "sha256": "20e02a52b292925f354864c27822308253d10a467b6f00b798333106f349338a"
+        }
+      ],
+      "trustLevel": "assets",
+      "compatibility": "compatible",
+      "contentHash": "sha256:772bea3ab4b8161516b89c85aa9a30f3bd558c2b91bdf5cb6042c0314f85c333"
     },
     {
       "id": "paperclipai:optional:content:content-machine",
