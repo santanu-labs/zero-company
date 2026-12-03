@@ -8,6 +8,7 @@ import type { AnchorHTMLAttributes, ReactElement } from "react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import type { Agent, IssueRecoveryAction } from "@paperclipai/shared";
 import { IssueRecoveryActionCard, NativeControllerContainmentRecovery, deriveRecoveryCardState } from "./IssueRecoveryActionCard";
+import { PRODUCT_NAME } from "@/lib/brand";
 
 const containmentApi = vi.hoisted(() => ({ resolveRecoveryAction: vi.fn() }));
 vi.mock("../api/issues", () => ({ issuesApi: containmentApi }));
@@ -163,7 +164,7 @@ describe("IssueRecoveryActionCard", () => {
     })} />);
     expect(node.querySelector("section")?.getAttribute("data-recovery-state")).toBe("in_progress");
     expect(node.textContent).toContain("Paperclip is recovering the existing run");
-    expect(node.querySelector('[data-testid="recovery-recovery-owner"]')?.textContent).toContain("Paperclip");
+    expect(node.querySelector('[data-testid="recovery-recovery-owner"]')?.textContent).toContain(PRODUCT_NAME);
     expect(node.textContent).not.toContain("Automatic retries are finished");
   });
 

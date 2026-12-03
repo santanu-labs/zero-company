@@ -25,7 +25,7 @@ Create a company in the UI, then install one template from the team catalog
 (UI: Teams catalog → Companies) or with the CLI:
 
 ```sh
-paperclipai teams install paperclipai/optional/companies/venture-studio --company-id <companyId>
+zero-company teams install paperclipai/optional/companies/venture-studio --company-id <companyId>
 ```
 
 | Template | Team under the Chief of Staff |
@@ -55,7 +55,7 @@ company-scoped.
 
 ```sh
 pnpm --filter @zero-company/plugin-company-ops build
-paperclipai plugin install ./packages/plugins/zero-company-ops
+zero-company plugin install ./packages/plugins/zero-company-ops
 ```
 
 Then open the plugin settings and set your timezone, standup times, LiveKit
@@ -94,7 +94,20 @@ Also available:
    token. It needs a public HTTPS URL (Railway gives you one). See
    `doc/chat-connector-development.md`.
 
-## 7. Deploy
+## 7. Email and meetings
+
+Sales and marketing agents get their own inbox, follow up with leads daily and
+book meetings. See [EMAIL.md](EMAIL.md).
+
+## 8. Branding and CLI
+
+The app shows **Zero Company** (window title, logo wordmark, system messages).
+Set `VITE_PRODUCT_NAME` at build time to use another name. The CLI also runs as
+`zero-company` (same commands as `paperclipai`). Internal package names and
+`PAPERCLIP_*` environment variables are unchanged so upstream updates still
+merge, and the MIT license notice stays.
+
+## 9. Deploy
 
 See [RAILWAY.md](RAILWAY.md) for a cloud deployment on Railway with cloud
 models.

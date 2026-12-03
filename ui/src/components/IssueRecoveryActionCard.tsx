@@ -53,6 +53,7 @@ import {
   type RecoveryRetryLineage,
 } from "@/lib/recovery-lineage";
 import { ANALYTICS_MASK_CLASS } from "@/lib/analytics/privacy";
+import { PRODUCT_NAME } from "@/lib/brand";
 
 export type RecoveryCardCardState = RecoveryDisplayState;
 export const deriveRecoveryCardState = deriveRecoveryDisplayState;
@@ -1196,7 +1197,7 @@ export function IssueRecoveryActionCard({
               >
                 {lineage.lane === "native_run" && (action.ownerType !== "board" || Boolean(lineage.liveRunId)) ? (
                   <>
-                    <span className="font-medium">Paperclip</span>
+                    <span className="font-medium">{PRODUCT_NAME}</span>
                     <span className="text-muted-foreground">recovers the existing run</span>
                   </>
                 ) : recoveryOwnerIsSourceOwner ? (

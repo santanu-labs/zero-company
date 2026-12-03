@@ -64,7 +64,7 @@ import {
   type UpOptions,
 } from "./commands/up.js";
 import { registerBoardCommands } from "./commands/board/index.js";
-import { isPcBinary } from "./commands/board/client.js";
+import { isPcBinary, isZeroCompanyBinary } from "./commands/board/client.js";
 
 const program = new Command();
 const DATA_DIR_OPTION_HELP =
@@ -73,8 +73,12 @@ const DATA_DIR_OPTION_HELP =
 program.enablePositionalOptions();
 
 program
-  .name(isPcBinary() ? "pc" : "paperclipai")
-  .description("Paperclip CLI — setup, diagnose, and configure your instance")
+  .name(isPcBinary() ? "pc" : isZeroCompanyBinary() ? "zero-company" : "paperclipai")
+  .description(
+    isZeroCompanyBinary()
+      ? "Zero Company CLI — setup, diagnose, and configure your instance"
+      : "Paperclip CLI — setup, diagnose, and configure your instance",
+  )
   .version(cliVersion);
 
 program

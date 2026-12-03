@@ -5,7 +5,8 @@
   "type": "module",
   "bin": {
     "paperclipai": "./dist/index.js",
-    "pc": "./dist/index.js"
+    "pc": "./dist/index.js",
+    "zero-company": "./dist/index.js"
   },
   "exports": {
     ".": "./dist/index.js",

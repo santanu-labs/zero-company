@@ -57,7 +57,7 @@ revenue and cost side by side.
 pnpm --filter @zero-company/plugin-company-ops test
 pnpm --filter @zero-company/plugin-company-ops typecheck
 pnpm --filter @zero-company/plugin-company-ops build
-paperclipai plugin install ./packages/plugins/zero-company-ops
+zero-company plugin install ./packages/plugins/zero-company-ops
 ```
 
 The voice side lives in `integrations/zero-standup-voice`.

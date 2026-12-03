@@ -50,6 +50,13 @@ export interface ResolvedBoardClient {
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
+/** Zero Company: the CLI also installs as `zero-company`. */
+export function isZeroCompanyBinary(argv: string[] = process.argv): boolean {
+  const binPath = argv[1] ?? "";
+  if (!binPath) return false;
+  return path.basename(binPath).replace(/\.(?:js|mjs|cjs|ts)$/i, "") === "zero-company";
+}
+
 export function isPcBinary(argv: string[] = process.argv): boolean {
   if (process.env.PAPERCLIP_CLI_PERSONA === "pc") {
     return true;
