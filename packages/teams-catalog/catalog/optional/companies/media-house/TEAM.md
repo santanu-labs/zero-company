@@ -20,6 +20,9 @@ includes:
   - skills/story-brief/SKILL.md
   - skills/audience-report/SKILL.md
   - skills/sales-pipeline/SKILL.md
+  - skills/email-outreach/SKILL.md
+  - skills/follow-up-cadence/SKILL.md
+  - skills/meeting-booking/SKILL.md
   - projects/company-ops/PROJECT.md
   - projects/editorial/PROJECT.md
   - projects/audience-and-revenue/PROJECT.md
@@ -63,6 +66,8 @@ proposes new hires for CEO approval, and runs the weekly revenue review.
 - Hiring: `hire-proposal` issues wait for CEO approval before an agent exists.
 - Team room: agents share, ask, hand off and ask for help with plain `@Name`
   mentions (mirrored to Slack), with automatic loop limits.
+- Email: sales and marketing roles have their own inbox (AgentMail), follow
+  up with leads daily, and book meetings, under the `sales-playbook` rules.
 
 ## Guardrails
 

@@ -59,6 +59,25 @@ describe("zero-company templates", () => {
     }
   });
 
+  it("gives sales and marketing roles an inbox, a follow-up routine and a playbook", () => {
+    for (const team of companyTeams) {
+      const agents = team.files
+        .filter((file) => file.kind === "agent")
+        .map((file) => readFrontmatter(team, file.path));
+      const emailAgents = agents.filter((agent) => ((agent.skills as string[]) ?? []).includes("email-outreach"));
+      expect(emailAgents.length, `${team.slug} email roles`).toBeGreaterThan(0);
+      for (const agent of emailAgents) {
+        expect(agent.skills, `${team.slug}/${agent.slug}`).toEqual(expect.arrayContaining(["follow-up-cadence", "meeting-booking"]));
+      }
+      const tasks = team.files.filter((file) => file.kind === "task").map((file) => readFrontmatter(team, file.path));
+      expect(tasks.filter((task) => task.slug === "daily-follow-ups"), `${team.slug} one follow-up routine`).toHaveLength(1);
+      const followUps = tasks.find((task) => task.slug === "daily-follow-ups");
+      expect(followUps, `${team.slug} daily-follow-ups`).toBeDefined();
+      expect(emailAgents.map((agent) => agent.slug)).toContain(followUps!.assignee);
+      expect(tasks.some((task) => task.slug === "sales-playbook"), `${team.slug} sales-playbook`).toBe(true);
+    }
+  });
+
   it("resolves every agent skill and reporting line inside the template", () => {
     const issues: string[] = [];
     for (const team of companyTeams) {
