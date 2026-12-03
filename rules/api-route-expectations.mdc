@@ -37,9 +37,6 @@ Instance-level routes such as `health.ts`, `liveness.ts`, `ready.ts`,
 `public-mcp.ts`, and `org-chart-svg.ts` have no company to check. Do not add a
 company access check to a route that serves no company data.
 
-The API reference for callers is in `docs/api/`. Update it when a public
-endpoint changes.
-
 ## Review criteria
 
 Flag a route that reads or writes company data without a company access check.
